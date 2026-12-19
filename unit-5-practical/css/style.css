@@ -381,9 +381,9 @@ img {
 
 .meme-card img {
   width: 100%;
-  height: 280px;
-  object-fit: cover;
-  object-position: center;
+  height: 360px;
+  object-fit: contain;
+  background-color: #f1f5f9;
 }
 
 .meme-card figcaption {
