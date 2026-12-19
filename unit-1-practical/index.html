@@ -152,7 +152,7 @@
 
     .memes-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1rem;
       margin-top: 0.75rem;
     }
@@ -168,15 +168,23 @@
     figure.meme-card img {
       display: block;
       width: 100%;
-      height: auto;
+      height: 240px;
+      object-fit: cover;
+      object-position: center;
     }
 
     figure.meme-card figcaption {
-      padding: 0.55rem 0.75rem;
-      font-size: 0.85rem;
+      padding: 0.6rem 0.75rem;
+      font-size: 0.88rem;
       color: var(--muted);
       text-align: center;
       font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      .memes-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     footer {
@@ -286,34 +294,35 @@
 
     <section id="memes">
       <h2>Fun Corner: Cat Memes</h2>
-      <p>A few relatable coding and student-life cat memes to keep things light.</p>
+      <p>Classic internet cat memes (saved locally from Imgflip so they always load cleanly).</p>
       <div class="memes-grid">
         <figure class="meme-card">
           <img
-            src="images/cat-meme-css.svg"
-            alt="Panicked orange cat meme saying me moves one div 2px, CSS destroys the entire page"
-            width="600"
-            height="450"
+            src="images/grumpy-cat.jpg"
+            alt="Grumpy Cat looking unimpressed — classic internet cat meme"
           >
-          <figcaption>Every CSS layout session ever</figcaption>
+          <figcaption>Grumpy Cat: &ldquo;I ran my code once. It was awful.&rdquo;</figcaption>
         </figure>
         <figure class="meme-card">
           <img
-            src="images/cat-meme-semicolon.svg"
-            alt="Suspicious tuxedo cat wearing sunglasses meme about code running on the first try with zero errors"
-            width="600"
-            height="450"
+            src="images/chemistry-cat.jpg"
+            alt="Chemistry Cat wearing glasses in front of a chalkboard — classic science cat meme"
           >
-          <figcaption>Zero errors on the first try?</figcaption>
+          <figcaption>Chemistry Cat: For the science &amp; tech vibes</figcaption>
         </figure>
         <figure class="meme-card">
           <img
-            src="images/cat-meme-judo.svg"
-            alt="Sleepy gray loaf cat wearing a judo black belt next to popcorn meme about being in loaf mode after swimming, judo, and movies"
-            width="600"
-            height="450"
+            src="images/boat-cat.jpg"
+            alt="Cat sitting behind a newspaper thinking deeply — I should buy a boat meme"
           >
-          <figcaption>Post-judo &amp; swimming mood</figcaption>
+          <figcaption>Newspaper Cat: &ldquo;I should really start that assignment.&rdquo;</figcaption>
+        </figure>
+        <figure class="meme-card">
+          <img
+            src="images/woman-yelling-at-cat.jpg"
+            alt="Woman yelling at Smudge the cat sitting confused at a dinner table meme"
+          >
+          <figcaption>Me vs. the JavaScript error message</figcaption>
         </figure>
       </div>
     </section>

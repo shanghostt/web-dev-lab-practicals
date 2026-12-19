@@ -358,6 +358,42 @@ img {
   text-decoration: underline;
 }
 
+/* Cat Memes Gallery */
+.memes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.meme-card {
+  margin: 0;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.meme-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.meme-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.meme-card figcaption {
+  padding: 0.8rem 1rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-align: center;
+}
+
 /* Contact */
 .contact-grid {
   display: grid;
@@ -514,7 +550,8 @@ img {
   }
 
   .skills-grid,
-  .projects-grid {
+  .projects-grid,
+  .memes-grid {
     grid-template-columns: 1fr;
   }
 
