@@ -83,7 +83,7 @@ function validateInputs() {
 
   if (!isValid) {
     formErrorBanner.textContent =
-      "Please fix the highlighted fields before calculating the result.";
+      "Hold up — fix the highlighted fields first (no sneaky 150/100 marks allowed).";
     formErrorBanner.hidden = false;
     formErrorBanner.classList.remove("shake-error");
     void formErrorBanner.offsetWidth;
@@ -113,44 +113,44 @@ function assignGrade(percentage, hasFailedSubject) {
       grade: "F",
       status: "Fail",
       remark: hasFailedSubject
-        ? "One or more subjects are below the passing mark (35). Additional practice is recommended."
-        : "Overall percentage is below 40%. Keep working hard and try again.",
+        ? "Chat, one or more subjects dipped below 35 — time to start the comeback arc."
+        : "Slightly cooked this round (< 40%). Lock in, reset, and run it back.",
     };
   } else if (percentage >= 90) {
     return {
       grade: "A+",
       status: "Pass",
-      remark: "Outstanding performance! Keep up the excellent work.",
+      remark: "Absolute academic weapon. Unreal aura — frame this screenshot.",
     };
   } else if (percentage >= 80) {
     return {
       grade: "A",
       status: "Pass",
-      remark: "Great job! Strong understanding across all subjects.",
+      remark: "Locked in and thriving. Clean W across the board.",
     };
   } else if (percentage >= 70) {
     return {
       grade: "B+",
       status: "Pass",
-      remark: "Very good result with consistent scores.",
+      remark: "Solid W. Parents are smiling and the Wi-Fi gods approve.",
     };
   } else if (percentage >= 60) {
     return {
       grade: "B",
       status: "Pass",
-      remark: "Good performance. Focus on key topics to reach the next tier.",
+      remark: "Respectable score — just one focused study night away from A-tier.",
     };
   } else if (percentage >= 50) {
     return {
       grade: "C",
       status: "Pass",
-      remark: "Satisfactory result. Regular revision will help improve scores.",
+      remark: "Safe zone unlocked. 'C' stands for 'Completely fine, trust.'",
     };
   } else {
     return {
       grade: "D",
       status: "Pass",
-      remark: "Passed. Strengthen core fundamentals for better results ahead.",
+      remark: "Clutched it right at the buzzer. Respect the survival instinct.",
     };
   }
 }

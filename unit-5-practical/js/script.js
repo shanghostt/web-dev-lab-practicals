@@ -78,7 +78,7 @@ if (contactForm && formFeedback) {
       return;
     }
 
-    formFeedback.textContent = `Thanks, ${name}! Your message has been recorded in this demo portfolio.`;
+    formFeedback.textContent = `W message received, ${name}! Logged in this demo portfolio — zero ghosting here.`;
     formFeedback.classList.add("is-success");
     contactForm.reset();
   });
