@@ -17,10 +17,6 @@
 | [`unit-4-practical`](./unit-4-practical) | Practical 4 – Unit 4: JavaScript Fundamentals | Interactive Student Marks Calculator with 5-subject validation, `addEventListener()`, conditional grading, and dynamic DOM output | `unit-4-practical/index.html` |
 | [`unit-5-practical`](./unit-5-practical) | Practical 5 – Unit 5: Web Hosting and Deployment | Personal Portfolio Website organized into `css/`, `js/`, and `images/`, ready for Netlify, Vercel, or GitHub Pages | `unit-5-practical/index.html` |
 
-## Optional Customization
-
-Replace the sample education percentages in `unit-1-practical/index.html` (and optionally `profile.jpg` in `unit-1-practical/` and `unit-5-practical/images/`) with your own records and photo if desired.
-
 ## Deploying Practical 5
 
 See [`unit-5-practical/DEPLOYMENT.md`](./unit-5-practical/DEPLOYMENT.md) for quick deployment steps on **Netlify**, **Vercel**, and **GitHub Pages**.
