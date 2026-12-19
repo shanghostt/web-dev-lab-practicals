@@ -9,7 +9,7 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-bar">
+    <div class="nav-pill">
       <a href="#intro" class="logo">Shaan<span>.</span></a>
 
       <button
@@ -29,71 +29,103 @@
         <a href="#intro">Home</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#memes">Cat Memes</a>
+        <a href="#memes">Memes</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Introduction / Hero Section -->
+    <!-- Bento Hero Section -->
     <section id="intro" class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">B.Tech CSE Student &bull; ERP: RU-26-01716 &bull; Bhilai, India</p>
-          <h1>Hi, I&rsquo;m <span>Shaan Ghosh</span>. I build clean, responsive web experiences.</h1>
-          <p class="hero-lead">
-            Undergraduate at Rungta International Skills University passionate about semantic HTML,
-            modern CSS layouts, and interactive JavaScript applications. Outside of coding, I enjoy
-            science &amp; technology, judo, swimming, and watching movies.
-          </p>
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">Explore Projects</a>
-            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      <div class="container">
+        <div class="bento-hero">
+          <div class="bento-card hero-copy">
+            <p class="status-dot"><span></span> B.Tech CSE (2026&ndash;2030) &bull; Bhilai, India</p>
+            <h1>Hi, I&rsquo;m <em>Shaan Ghosh</em>. Building clean, modern web experiences.</h1>
+            <p class="hero-lead">
+              Computer Science undergraduate at Rungta International Skills University focused on semantic HTML,
+              responsive CSS layouts, and interactive JavaScript. Outside of coding, I enjoy science &amp; technology,
+              judo, swimming, and watching movies.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">Explore Projects &rarr;</a>
+              <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
           </div>
-        </div>
 
-        <div class="hero-visual">
-          <div class="avatar-frame">
+          <div class="bento-card hero-photo-card">
             <img
               src="images/profile.jpg"
               alt="Portrait photograph of Shaan Ghosh"
-              width="320"
-              height="320"
+              width="340"
+              height="340"
             >
+            <div class="photo-caption">
+              <strong>Shaan Ghosh</strong>
+              <span>ERP: RU-26-01716</span>
+            </div>
+          </div>
+
+          <div class="bento-stats">
+            <div class="stat-tile">
+              <span class="stat-label">University</span>
+              <strong>RISU, Bhilai</strong>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-label">Course Code</span>
+              <strong>RU-100-01-00002-V2</strong>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-label">Focus</span>
+              <strong>HTML / CSS / JS</strong>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-label">Hobbies</span>
+              <strong>Judo &bull; Swim &bull; Sci-Tech</strong>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Skills Section -->
-    <section id="skills" class="section section-alt">
+    <section id="skills" class="section">
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow">Capabilities</p>
+          <p class="eyebrow">01 &bull; Capabilities</p>
           <h2>Technical Skills</h2>
           <p>Core technologies and tools I use to design, build, and deploy web projects.</p>
         </div>
 
         <div class="skills-grid">
           <article class="skill-card">
-            <h3>HTML5 &amp; Accessibility</h3>
-            <p>Semantic document structure, accessible forms, tables, media elements, and SEO-friendly markup.</p>
+            <div class="skill-top">
+              <h3>HTML5 &amp; Accessibility</h3>
+              <span>90%</span>
+            </div>
+            <p>Semantic document structure, accessible forms, tables, media elements, and clean markup.</p>
             <div class="skill-meter" aria-label="Proficiency 90 percent">
               <span style="width: 90%"></span>
             </div>
           </article>
 
           <article class="skill-card">
-            <h3>CSS3 &amp; Responsive Design</h3>
-            <p>Flexbox, CSS Grid, custom properties, transitions, positioning, and mobile-first media queries.</p>
+            <div class="skill-top">
+              <h3>CSS3 &amp; Responsive Design</h3>
+              <span>85%</span>
+            </div>
+            <p>Flexbox, CSS Grid, bento layouts, custom properties, transitions, and mobile-first media queries.</p>
             <div class="skill-meter" aria-label="Proficiency 85 percent">
               <span style="width: 85%"></span>
             </div>
           </article>
 
           <article class="skill-card">
-            <h3>JavaScript (ES6+)</h3>
+            <div class="skill-top">
+              <h3>JavaScript (ES6+)</h3>
+              <span>78%</span>
+            </div>
             <p>DOM manipulation, event listeners, client-side validation, functions, and interactive UI state.</p>
             <div class="skill-meter" aria-label="Proficiency 78 percent">
               <span style="width: 78%"></span>
@@ -101,8 +133,11 @@
           </article>
 
           <article class="skill-card">
-            <h3>Git, GitHub &amp; Deployment</h3>
-            <p>Version control workflows, branch management, and static site hosting via GitHub Pages, Netlify, and Vercel.</p>
+            <div class="skill-top">
+              <h3>Git, GitHub &amp; Deployment</h3>
+              <span>82%</span>
+            </div>
+            <p>Version control workflows and static hosting via GitHub Pages, Netlify, and Vercel.</p>
             <div class="skill-meter" aria-label="Proficiency 82 percent">
               <span style="width: 82%"></span>
             </div>
@@ -115,39 +150,39 @@
     <section id="projects" class="section">
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow">Selected Work</p>
+          <p class="eyebrow">02 &bull; Selected Work</p>
           <h2>Academic &amp; Lab Projects</h2>
-          <p>Highlights built during the Web Development Laboratory (<code>RU-100-01-00002-V2</code>).</p>
+          <p>Interactive practicals built during the Web Development Laboratory.</p>
         </div>
 
-        <div class="projects-grid">
-          <article class="project-card">
+        <div class="projects-bento">
+          <article class="project-card project-featured">
             <img src="images/project-fest.svg" alt="TechVista 2026 college fest webpage preview">
             <div class="project-body">
-              <span class="project-tag">HTML5</span>
+              <span class="project-tag">HTML5 &bull; Unit 2</span>
               <h3>TechVista 2026 Fest Portal</h3>
-              <p>Multi-section college fest webpage featuring an image gallery, embedded HTML5 audio teaser, and event timetable.</p>
-              <a href="../unit-2-practical/index.html" class="project-link">View Project &rarr;</a>
+              <p>Multi-section college fest webpage featuring an image gallery, embedded HTML5 audio teaser player, smooth anchor navigation, and full event timetable.</p>
+              <a href="../unit-2-practical/index.html" class="project-link">Open Project &rarr;</a>
             </div>
           </article>
 
           <article class="project-card">
             <img src="images/project-store.jpg" alt="NovaDesk minimalist product showcase preview">
             <div class="project-body">
-              <span class="project-tag">CSS3 Grid</span>
+              <span class="project-tag">CSS3 Grid &bull; Unit 3</span>
               <h3>NovaDesk Product Showcase</h3>
-              <p>Responsive e-commerce grid with positioned sale badges, smooth hover transitions, and external stylesheet theming.</p>
-              <a href="../unit-3-practical/index.html" class="project-link">View Project &rarr;</a>
+              <p>Minimalist e-commerce grid with positioned sale badges, hover transitions, and external stylesheet theming.</p>
+              <a href="../unit-3-practical/index.html" class="project-link">Open Project &rarr;</a>
             </div>
           </article>
 
           <article class="project-card">
             <img src="images/project-calculator.svg" alt="Interactive student marks calculator webpage preview">
             <div class="project-body">
-              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">JavaScript &bull; Unit 4</span>
               <h3>Student Marks Calculator</h3>
-              <p>Interactive grade calculator with real-time input validation, conditional grading logic, and dynamic DOM reporting.</p>
-              <a href="../unit-4-practical/index.html" class="project-link">View Project &rarr;</a>
+              <p>Interactive grade calculator with real-time validation, conditional grading logic, and live DOM report generation.</p>
+              <a href="../unit-4-practical/index.html" class="project-link">Open Project &rarr;</a>
             </div>
           </article>
         </div>
@@ -158,9 +193,9 @@
     <section id="memes" class="section">
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow">Fun Corner</p>
+          <p class="eyebrow">03 &bull; Fun Corner</p>
           <h2>Internet Cat Memes</h2>
-          <p>A completely different set of cat memes from Unit 1 (sourced from Imgflip).</p>
+          <p>A separate set of cat memes from Unit 1 (saved locally so they never break offline).</p>
         </div>
 
         <div class="memes-grid">
@@ -185,52 +220,53 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="section section-alt">
-      <div class="container contact-grid">
-        <div class="contact-info">
-          <p class="eyebrow">Contact</p>
-          <h2>Let&rsquo;s connect and collaborate.</h2>
-          <p>
-            Have feedback on a project, an idea for a hackathon team, or an internship opportunity?
-            Reach out using the form or contact details below.
-          </p>
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-bento">
+          <div class="contact-info">
+            <p class="eyebrow">04 &bull; Contact</p>
+            <h2>Let&rsquo;s connect and collaborate.</h2>
+            <p>
+              Have feedback on a project, a hackathon idea, or want to connect? Drop a message using the form or reach out directly.
+            </p>
 
-          <ul class="contact-list">
-            <li>
-              <strong>ERP ID:</strong>
-              RU-26-01716
-            </li>
-            <li>
-              <strong>Email:</strong>
-              <a href="mailto:shaan.ghosh@rungta.org">shaan.ghosh@rungta.org</a>
-            </li>
-            <li>
-              <strong>Location:</strong>
-              Bhilai, Chhattisgarh, India
-            </li>
-            <li>
-              <strong>GitHub:</strong>
-              <a href="https://github.com/shanghostt" target="_blank" rel="noopener noreferrer">github.com/shanghostt</a>
-            </li>
-          </ul>
+            <ul class="contact-list">
+              <li>
+                <strong>ERP ID</strong>
+                <span>RU-26-01716</span>
+              </li>
+              <li>
+                <strong>Email</strong>
+                <a href="mailto:shaan.ghosh@rungta.org">shaan.ghosh@rungta.org</a>
+              </li>
+              <li>
+                <strong>Location</strong>
+                <span>Bhilai, Chhattisgarh, India</span>
+              </li>
+              <li>
+                <strong>GitHub</strong>
+                <a href="https://github.com/shanghostt" target="_blank" rel="noopener noreferrer">github.com/shanghostt</a>
+              </li>
+            </ul>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-row">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" placeholder="shaan.ghosh@rungta.org" required>
+            </div>
+            <div class="form-row">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">Send Message</button>
+            <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
         </div>
-
-        <form id="contact-form" class="contact-form" novalidate>
-          <div class="form-row">
-            <label for="contact-name">Your Name</label>
-            <input type="text" id="contact-name" placeholder="Enter your full name" required>
-          </div>
-          <div class="form-row">
-            <label for="contact-email">Email Address</label>
-            <input type="email" id="contact-email" placeholder="shaan.ghosh@rungta.org" required>
-          </div>
-          <div class="form-row">
-            <label for="contact-message">Message</label>
-            <textarea id="contact-message" rows="4" placeholder="Write your message here..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary full-width">Send Message</button>
-          <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
-        </form>
       </div>
     </section>
   </main>

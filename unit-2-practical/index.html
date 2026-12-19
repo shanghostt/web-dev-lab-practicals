@@ -6,14 +6,14 @@
   <title>TechVista 2026 — Annual College Fest | RISU Bhilai</title>
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #faf5eb;
       --surface: #ffffff;
-      --ink: #132033;
-      --muted: #4b5c74;
-      --primary: #0f766e;
-      --primary-dark: #115e59;
-      --accent: #ea580c;
-      --border: #dbe4ee;
+      --ink: #1e1330;
+      --muted: #574b68;
+      --primary: #5b21b6;
+      --primary-dark: #3b0764;
+      --accent: #f59e0b;
+      --border: #1e1330;
     }
 
     * {
@@ -26,98 +26,118 @@
 
     body {
       margin: 0;
-      font-family: "Segoe UI", Arial, sans-serif;
+      font-family: "Segoe UI", system-ui, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--ink);
       line-height: 1.6;
     }
 
     header.site-header {
-      background: linear-gradient(135deg, #0f2942 0%, #0f766e 100%);
+      background-color: #1e1330;
       color: #ffffff;
-      padding: 3rem 1.5rem 2.5rem;
-      text-align: center;
+      padding: 3.5rem 1.5rem 3rem;
+      text-align: left;
+      border-bottom: 5px solid var(--accent);
     }
 
     .fest-badge {
       display: inline-block;
       background-color: var(--accent);
-      color: #ffffff;
-      padding: 0.25rem 0.85rem;
-      border-radius: 999px;
+      color: #1e1330;
+      padding: 0.3rem 0.9rem;
       font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
+      font-weight: 800;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.9rem;
     }
 
     header.site-header h1 {
-      margin: 0.2rem 0 0.5rem;
-      font-size: clamp(2rem, 4vw, 3rem);
-      letter-spacing: -0.02em;
+      max-width: 1040px;
+      margin: 0 auto 0.5rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.4rem, 5.2vw, 3.8rem);
+      letter-spacing: -0.025em;
+      line-height: 1.05;
+    }
+
+    header.site-header p,
+    header.site-header .fest-badge {
+      display: block;
+      max-width: 1040px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    header.site-header .fest-badge {
+      width: fit-content;
+      margin-left: max(0px, calc((100% - 1040px) / 2));
     }
 
     header.site-header p {
-      max-width: 680px;
-      margin: 0 auto;
-      color: #e2e8f0;
-      font-size: 1.05rem;
+      color: #ddd6fe;
+      font-size: 1.08rem;
     }
 
     nav.fest-nav {
       position: sticky;
       top: 0;
       z-index: 10;
-      background-color: #0b1e30;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      background-color: #ffffff;
+      border-bottom: 2px solid var(--ink);
     }
 
     nav.fest-nav ul {
       list-style: none;
-      margin: 0;
-      padding: 0.85rem 1rem;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0.8rem 1.25rem;
       display: flex;
-      justify-content: center;
+      justify-content: flex-start;
       flex-wrap: wrap;
-      gap: 0.75rem 1.75rem;
+      gap: 0.5rem 1.5rem;
     }
 
     nav.fest-nav a {
-      color: #f1f5f9;
+      color: var(--ink);
       text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      padding: 0.2rem 0.3rem;
+      font-weight: 800;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.25rem 0.45rem;
     }
 
     nav.fest-nav a:hover,
     nav.fest-nav a:focus {
-      color: #5eead4;
-      text-decoration: underline;
+      background-color: var(--accent);
+      color: var(--ink);
     }
 
     main {
       max-width: 1040px;
       margin: 0 auto;
-      padding: 2rem 1.25rem 3rem;
+      padding: 2.25rem 1.25rem 3rem;
     }
 
     section {
       background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.75rem;
-      margin-bottom: 1.75rem;
-      scroll-margin-top: 4rem;
+      border: 2px solid var(--border);
+      padding: 1.85rem;
+      margin-bottom: 1.85rem;
+      box-shadow: 6px 6px 0 var(--ink);
+      scroll-margin-top: 4.5rem;
     }
 
     section h2 {
       margin-top: 0;
-      color: #0f2942;
-      font-size: 1.55rem;
-      border-left: 4px solid var(--primary);
-      padding-left: 0.75rem;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.7rem;
+      border-bottom: 3px solid var(--accent);
+      display: inline-block;
+      padding-bottom: 0.2rem;
+      margin-bottom: 1rem;
     }
 
     .highlights-grid {
@@ -128,15 +148,14 @@
     }
 
     .highlight-card {
-      background-color: #f1f7f6;
-      border: 1px solid #cce3df;
-      border-radius: 10px;
-      padding: 1rem 1.1rem;
+      background-color: #f5f0ff;
+      border: 2px solid var(--ink);
+      padding: 1.05rem 1.15rem;
     }
 
     .highlight-card h3 {
       margin: 0 0 0.25rem;
-      color: var(--primary-dark);
+      color: var(--primary);
       font-size: 1.05rem;
     }
 
@@ -155,10 +174,9 @@
 
     figure.gallery-item {
       margin: 0;
-      border: 1px solid var(--border);
-      border-radius: 10px;
+      border: 2px solid var(--ink);
       overflow: hidden;
-      background-color: #fafcfe;
+      background-color: #faf5eb;
     }
 
     figure.gallery-item img {
@@ -166,6 +184,7 @@
       width: 100%;
       height: 210px;
       object-fit: cover;
+      border-bottom: 2px solid var(--ink);
     }
 
     figure.gallery-item figcaption {
@@ -181,9 +200,8 @@
     }
 
     .media-box {
-      background-color: #f1f5f9;
-      border: 1px solid var(--border);
-      border-radius: 10px;
+      background-color: #fef3c7;
+      border: 2px solid var(--ink);
       padding: 1.25rem;
       margin-top: 1rem;
     }
@@ -207,44 +225,48 @@
     caption {
       caption-side: top;
       text-align: left;
-      font-weight: 600;
+      font-weight: 700;
       color: var(--muted);
       margin-bottom: 0.6rem;
     }
 
     th,
     td {
-      border: 1px solid var(--border);
+      border: 1.5px solid var(--ink);
       padding: 0.8rem 0.9rem;
       text-align: left;
     }
 
     th {
-      background-color: #0f2942;
-      color: #ffffff;
-      font-weight: 600;
+      background-color: var(--ink);
+      color: var(--accent);
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
     }
 
     tbody tr:nth-child(even) {
-      background-color: #f8fbff;
+      background-color: #faf5eb;
     }
 
     .tag {
       display: inline-block;
-      padding: 0.2rem 0.6rem;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 700;
+      padding: 0.18rem 0.6rem;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      border: 1.5px solid var(--ink);
     }
 
     .tag-tech {
-      background-color: #ccfbf1;
-      color: #115e59;
+      background-color: #ddd6fe;
+      color: #3b0764;
     }
 
     .tag-cult {
-      background-color: #ffedd5;
-      color: #9a3412;
+      background-color: #fde68a;
+      color: #78350f;
     }
 
     address {
@@ -253,21 +275,22 @@
     }
 
     address a {
-      color: var(--primary-dark);
-      font-weight: 600;
+      color: var(--primary);
+      font-weight: 700;
     }
 
     footer {
-      background-color: #0b1e30;
-      color: #cbd5e1;
+      background-color: #1e1330;
+      color: #e9d5ff;
       text-align: center;
       padding: 1.5rem 1rem;
       font-size: 0.9rem;
     }
 
     footer a {
-      color: #5eead4;
+      color: var(--accent);
       text-decoration: none;
+      font-weight: 700;
     }
   </style>
 </head>

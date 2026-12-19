@@ -6,362 +6,598 @@
   <title>Shaan Ghosh — Personal Profile</title>
   <style>
     :root {
-      --bg: #f6f8fb;
-      --surface: #ffffff;
-      --text: #1c2430;
-      --muted: #526072;
-      --accent: #1d4ed8;
-      --border: #d9e1ec;
+      --paper: #f3efe6;
+      --card: #fffdf8;
+      --ink: #18181b;
+      --muted: #52525b;
+      --accent: #d9480f;
+      --accent-soft: #fff0e8;
+      --rule: #18181b;
+      --subtle-rule: #d6cfc2;
     }
 
     * {
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
-      font-family: "Segoe UI", Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+      background-color: var(--paper);
+      color: var(--ink);
       line-height: 1.65;
     }
 
-    header {
-      background-color: #162447;
-      color: #ffffff;
-      padding: 2rem 1.25rem;
-      text-align: center;
+    .page-shell {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 3rem;
+      display: grid;
+      grid-template-columns: 300px minmax(0, 1fr);
+      gap: 2.25rem;
+      align-items: start;
+    }
+
+    /* Sticky Left Editorial Sidebar */
+    .sidebar {
+      position: sticky;
+      top: 1.5rem;
+      background-color: var(--card);
+      border: 2px solid var(--rule);
+      padding: 1.5rem;
+      box-shadow: 6px 6px 0 var(--ink);
+    }
+
+    .profile-photo {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      border: 2px solid var(--rule);
+      margin-bottom: 1.1rem;
+    }
+
+    .erp-pill {
+      display: inline-block;
+      background-color: var(--ink);
+      color: var(--paper);
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 0.25rem 0.65rem;
+      margin-bottom: 0.6rem;
     }
 
     header h1 {
-      margin: 0 0 0.35rem;
+      margin: 0 0 0.3rem;
+      font-family: Georgia, "Times New Roman", serif;
       font-size: 2rem;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
     }
 
     header p {
-      margin: 0;
-      color: #cbd5e1;
-      font-size: 1rem;
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+      font-size: 0.9rem;
     }
 
     nav {
-      background-color: #1f3360;
-      padding: 0.75rem 1rem;
-      text-align: center;
+      border-top: 2px solid var(--subtle-rule);
+      border-bottom: 2px solid var(--subtle-rule);
+      padding: 0.6rem 0;
+      margin-bottom: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
     }
 
     nav a {
-      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      color: var(--ink);
       text-decoration: none;
-      margin: 0 0.85rem;
-      font-weight: 600;
-      font-size: 0.95rem;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.42rem 0.5rem;
+      transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+    }
+
+    nav a span {
+      font-family: ui-monospace, Consolas, monospace;
+      color: var(--accent);
+      font-size: 0.8rem;
     }
 
     nav a:hover,
     nav a:focus {
-      color: #93c5fd;
-      text-decoration: underline;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      transform: translateX(4px);
     }
 
+    .sidebar-email {
+      display: block;
+      text-align: center;
+      background-color: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 0.68rem 0.9rem;
+      border: 2px solid var(--rule);
+      box-shadow: 3px 3px 0 var(--ink);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .sidebar-email:hover {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    /* Right Scrolling Editorial Column */
     main {
-      max-width: 920px;
-      margin: 2rem auto;
-      padding: 0 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
     }
 
     section {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.5rem 1.75rem;
-      margin-bottom: 1.5rem;
+      background-color: var(--card);
+      border: 2px solid var(--rule);
+      padding: 1.75rem 2rem;
+      box-shadow: 6px 6px 0 var(--ink);
+      scroll-margin-top: 1.5rem;
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      border-bottom: 2px solid var(--rule);
+      padding-bottom: 0.6rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .sec-num {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--accent);
     }
 
     h2 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.6rem;
+      letter-spacing: -0.015em;
+    }
+
+    .lead-copy {
+      font-size: 1.08rem;
       margin-top: 0;
-      color: #162447;
-      border-bottom: 2px solid #e2e8f0;
-      padding-bottom: 0.45rem;
-      font-size: 1.35rem;
     }
 
-    .intro-layout {
-      display: flex;
-      gap: 1.5rem;
-      align-items: center;
-      flex-wrap: wrap;
+    .meta-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin-top: 1.25rem;
     }
 
-    .profile-photo {
-      border-radius: 10px;
-      border: 3px solid #e2e8f0;
-      object-fit: cover;
-      object-position: center top;
-      flex-shrink: 0;
+    .meta-box {
+      border: 1.5px solid var(--subtle-rule);
+      background-color: var(--paper);
+      padding: 0.7rem 0.85rem;
     }
 
-    .intro-text {
-      flex: 1;
-      min-width: 240px;
+    .meta-box small {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .meta-box strong {
+      font-size: 0.94rem;
+    }
+
+    /* Table */
+    .table-wrap {
+      overflow-x: auto;
     }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      margin-top: 0.75rem;
     }
 
     caption {
       caption-side: top;
       text-align: left;
-      font-weight: 600;
+      font-size: 0.88rem;
       color: var(--muted);
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.6rem;
+      font-weight: 600;
     }
 
     th,
     td {
-      border: 1px solid var(--border);
-      padding: 0.7rem 0.85rem;
+      border: 1.5px solid var(--rule);
+      padding: 0.75rem 0.9rem;
       text-align: left;
     }
 
     th {
-      background-color: #eef3fb;
-      color: #162447;
+      background-color: var(--ink);
+      color: var(--paper);
+      font-size: 0.86rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
     }
 
     tbody tr:nth-child(even) {
-      background-color: #f9fbfe;
+      background-color: var(--paper);
     }
 
-    ul {
-      padding-left: 1.25rem;
+    /* Interests Bento List */
+    ul.interests-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+
+    ul.interests-grid li {
+      border: 1.5px solid var(--rule);
+      background-color: var(--paper);
+      padding: 1rem 1.1rem;
+      border-left: 5px solid var(--accent);
+    }
+
+    ul.interests-grid strong {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    /* Cat Memes Polaroid Grid */
+    .memes-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-top: 0.75rem;
+    }
+
+    figure.meme-card {
+      margin: 0;
+      border: 2px solid var(--rule);
+      background-color: #ffffff;
+      padding: 0.6rem 0.6rem 0.85rem;
+      box-shadow: 4px 4px 0 var(--subtle-rule);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    figure.meme-card:nth-child(odd):hover {
+      transform: rotate(-1deg) translateY(-3px);
+      box-shadow: 5px 5px 0 var(--accent);
+    }
+
+    figure.meme-card:nth-child(even):hover {
+      transform: rotate(1deg) translateY(-3px);
+      box-shadow: 5px 5px 0 var(--accent);
+    }
+
+    figure.meme-card img {
+      display: block;
+      width: 100%;
+      height: 235px;
+      object-fit: cover;
+      object-position: center;
+      border: 1.5px solid var(--rule);
+    }
+
+    figure.meme-card figcaption {
+      padding-top: 0.65rem;
+      font-size: 0.86rem;
+      color: var(--ink);
+      text-align: center;
+      font-weight: 700;
+    }
+
+    /* Links Grid */
+    ul.links-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+    }
+
+    ul.links-list li {
+      border: 1.5px solid var(--rule);
+      background-color: var(--paper);
+      padding: 0.9rem 1rem;
     }
 
     .links-list a {
+      display: block;
       color: var(--accent);
       text-decoration: none;
-      font-weight: 600;
+      font-weight: 800;
+      margin-bottom: 0.2rem;
     }
 
     .links-list a:hover {
       text-decoration: underline;
     }
 
-    .memes-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1rem;
-      margin-top: 0.75rem;
-    }
-
-    figure.meme-card {
-      margin: 0;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      overflow: hidden;
-      background-color: #f9fbfe;
-    }
-
-    figure.meme-card img {
-      display: block;
-      width: 100%;
-      height: 240px;
-      object-fit: cover;
-      object-position: center;
-    }
-
-    figure.meme-card figcaption {
-      padding: 0.6rem 0.75rem;
-      font-size: 0.88rem;
+    .links-list small {
       color: var(--muted);
-      text-align: center;
-      font-weight: 600;
-    }
-
-    @media (max-width: 600px) {
-      .memes-grid {
-        grid-template-columns: 1fr;
-      }
+      font-size: 0.84rem;
     }
 
     footer {
+      grid-column: 1 / -1;
       text-align: center;
       padding: 1.25rem;
+      margin-top: 0.5rem;
+      border-top: 2px solid var(--rule);
       color: var(--muted);
-      font-size: 0.9rem;
-      border-top: 1px solid var(--border);
-      background-color: var(--surface);
+      font-size: 0.88rem;
+      font-weight: 600;
     }
 
     footer a {
       color: var(--accent);
       text-decoration: none;
     }
+
+    @media (max-width: 900px) {
+      .page-shell {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .sidebar {
+        position: static;
+      }
+
+      .profile-photo {
+        max-width: 220px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      section {
+        padding: 1.25rem;
+      }
+
+      .meta-strip,
+      ul.interests-grid,
+      .memes-grid,
+      ul.links-list {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Shaan Ghosh</h1>
-    <p>B.Tech Computer Science &amp; Engineering Student &bull; ERP: RU-26-01716 &bull; Rungta International Skills University, Bhilai</p>
-  </header>
-
-  <nav aria-label="Primary Navigation">
-    <a href="#introduction">Introduction</a>
-    <a href="#education">Education</a>
-    <a href="#interests">Interests</a>
-    <a href="#memes">Cat Memes</a>
-    <a href="#links">Useful Links</a>
-  </nav>
-
-  <main>
-    <section id="introduction">
-      <h2>Introduction</h2>
-      <div class="intro-layout">
+  <div class="page-shell">
+    <aside class="sidebar">
+      <header>
         <img
           src="profile.jpg"
           alt="Portrait photograph of Shaan Ghosh, a computer science undergraduate student"
-          width="180"
-          height="180"
+          width="240"
+          height="240"
           class="profile-photo"
         >
-        <div class="intro-text">
-          <p>
-            Hello! I am <strong>Shaan Ghosh</strong> (ERP: <code>RU-26-01716</code>), a B.Tech Computer Science &amp; Engineering student
-            at <em>Rungta International Skills University, Bhilai</em>. I enjoy learning how clean, accessible
-            web applications are built using foundational technologies like HTML5, CSS3, and JavaScript.
-          </p>
-          <p>
-            This personal profile page was developed for <strong>Practical 1 (Unit 1: HTML Fundamentals)</strong>
-            of the Web Development Laboratory (<code>RU-100-01-00002-V2</code>).
-          </p>
-          <p>
-            Email:
-            <a href="mailto:shaan.ghosh@rungta.org?subject=Hello%20from%20your%20Profile%20Page">
-              shaan.ghosh@rungta.org
-            </a>
-          </p>
+        <span class="erp-pill">ERP: RU-26-01716</span>
+        <h1>Shaan Ghosh</h1>
+        <p>B.Tech Computer Science &amp; Engineering &bull; Rungta International Skills University, Bhilai</p>
+      </header>
+
+      <nav aria-label="Primary Navigation">
+        <a href="#introduction"><span>01</span> Introduction</a>
+        <a href="#education"><span>02</span> Education</a>
+        <a href="#interests"><span>03</span> Interests</a>
+        <a href="#memes"><span>04</span> Cat Memes</a>
+        <a href="#links"><span>05</span> Useful Links</a>
+      </nav>
+
+      <a class="sidebar-email" href="mailto:shaan.ghosh@rungta.org?subject=Hello%20from%20your%20Profile%20Page">
+        Email Shaan &rarr;
+      </a>
+    </aside>
+
+    <main>
+      <section id="introduction">
+        <div class="sec-head">
+          <span class="sec-num">01</span>
+          <h2>Introduction</h2>
         </div>
-      </div>
-    </section>
+        <p class="lead-copy">
+          Hello! I am <strong>Shaan Ghosh</strong> (ERP: <code>RU-26-01716</code>), a B.Tech Computer Science
+          &amp; Engineering student at <em>Rungta International Skills University, Bhilai</em>. I enjoy learning
+          how clean, accessible web applications are built using HTML5, CSS3, and JavaScript.
+        </p>
+        <p>
+          This personal profile page was developed for <strong>Practical 1 (Unit 1: HTML Fundamentals)</strong>
+          of the Web Development Laboratory (<code>RU-100-01-00002-V2</code>).
+        </p>
+        <div class="meta-strip">
+          <div class="meta-box">
+            <small>Program</small>
+            <strong>B.Tech CSE (2026&ndash;30)</strong>
+          </div>
+          <div class="meta-box">
+            <small>Campus</small>
+            <strong>RISU, Bhilai</strong>
+          </div>
+          <div class="meta-box">
+            <small>Email</small>
+            <strong>shaan.ghosh@rungta.org</strong>
+          </div>
+        </div>
+      </section>
 
-    <section id="education">
-      <h2>Education</h2>
-      <table>
-        <caption>Academic Qualifications Summary</caption>
-        <thead>
-          <tr>
-            <th scope="col">Qualification</th>
-            <th scope="col">Institution / Board</th>
-            <th scope="col">Year</th>
-            <th scope="col">Score / Status</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>B.Tech in Computer Science &amp; Engineering</td>
-            <td>Rungta International Skills University, Bhilai</td>
-            <td>2026 &ndash; 2030</td>
-            <td>Pursuing (Semester I)</td>
-          </tr>
-          <tr>
-            <td>Higher Secondary (Class XII &ndash; Science)</td>
-            <td>Loyola School, Bilaspur</td>
-            <td>2026</td>
-            <td>69%</td>
-          </tr>
-          <tr>
-            <td>Secondary School (Class X)</td>
-            <td>Loyola School, Bilaspur</td>
-            <td>2024</td>
-            <td>75.6%</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
+      <section id="education">
+        <div class="sec-head">
+          <span class="sec-num">02</span>
+          <h2>Education</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>Academic Qualifications Summary</caption>
+            <thead>
+              <tr>
+                <th scope="col">Qualification</th>
+                <th scope="col">Institution / School</th>
+                <th scope="col">Year</th>
+                <th scope="col">Score / Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>B.Tech in Computer Science &amp; Engineering</td>
+                <td>Rungta International Skills University, Bhilai</td>
+                <td>2026 &ndash; 2030</td>
+                <td>Pursuing (Semester I)</td>
+              </tr>
+              <tr>
+                <td>Higher Secondary (Class XII &ndash; Science)</td>
+                <td>Loyola School, Bilaspur</td>
+                <td>2026</td>
+                <td>69%</td>
+              </tr>
+              <tr>
+                <td>Secondary School (Class X)</td>
+                <td>Loyola School, Bilaspur</td>
+                <td>2024</td>
+                <td>75.6%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-    <section id="interests">
-      <h2>Interests &amp; Hobbies</h2>
-      <ul>
-        <li><strong>Watching Movies:</strong> Enjoying films across sci-fi, action, thriller, and drama genres.</li>
-        <li><strong>Swimming:</strong> Staying fit and building endurance in the pool.</li>
-        <li><strong>Judo:</strong> Practicing discipline, balance, and martial arts techniques.</li>
-        <li><strong>Science and Technology:</strong> Exploring emerging technologies, gadgets, and modern web development.</li>
-      </ul>
-    </section>
+      <section id="interests">
+        <div class="sec-head">
+          <span class="sec-num">03</span>
+          <h2>Interests &amp; Hobbies</h2>
+        </div>
+        <ul class="interests-grid">
+          <li>
+            <strong>Watching Movies</strong>
+            Enjoying films across sci-fi, action, thriller, and drama genres.
+          </li>
+          <li>
+            <strong>Swimming</strong>
+            Staying fit and building endurance in the pool.
+          </li>
+          <li>
+            <strong>Judo</strong>
+            Practicing discipline, balance, and martial arts techniques.
+          </li>
+          <li>
+            <strong>Science and Technology</strong>
+            Exploring emerging technologies, gadgets, and modern web development.
+          </li>
+        </ul>
+      </section>
 
-    <section id="memes">
-      <h2>Fun Corner: Cat Memes</h2>
-      <p>Four internet cat memes saved locally so they always load cleanly.</p>
-      <div class="memes-grid">
-        <figure class="meme-card">
-          <img
-            src="images/smiling-cat.jpg"
-            alt="Wide-eyed tabby cat smiling goofily at the camera"
-          >
-          <figcaption>Me pretending I understood the lecture</figcaption>
-        </figure>
-        <figure class="meme-card">
-          <img
-            src="images/crying-cat.jpg"
-            alt="White cat with glossy teary eyes — classic crying cat meme"
-          >
-          <figcaption>When the code breaks right before viva</figcaption>
-        </figure>
-        <figure class="meme-card">
-          <img
-            src="images/polite-cat.jpg"
-            alt="Polite white and black cat giving an awkward tight-lipped smile"
-          >
-          <figcaption>Me politely waiting for Wi-Fi to reconnect</figcaption>
-        </figure>
-        <figure class="meme-card">
-          <img
-            src="images/heavy-breathing-cat.jpg"
-            alt="Fluffy wide-eyed cat staring intensely with heavy breathing caption"
-          >
-          <figcaption>Staring at the loading bar during submission</figcaption>
-        </figure>
-      </div>
-    </section>
+      <section id="memes">
+        <div class="sec-head">
+          <span class="sec-num">04</span>
+          <h2>Fun Corner: Cat Memes</h2>
+        </div>
+        <p>Four internet cat memes saved locally so they always load cleanly.</p>
+        <div class="memes-grid">
+          <figure class="meme-card">
+            <img
+              src="images/smiling-cat.jpg"
+              alt="Wide-eyed tabby cat smiling goofily at the camera"
+            >
+            <figcaption>Me pretending I understood the lecture</figcaption>
+          </figure>
+          <figure class="meme-card">
+            <img
+              src="images/crying-cat.jpg"
+              alt="White cat with glossy teary eyes — classic crying cat meme"
+            >
+            <figcaption>When the code breaks right before viva</figcaption>
+          </figure>
+          <figure class="meme-card">
+            <img
+              src="images/polite-cat.jpg"
+              alt="Polite white and black cat giving an awkward tight-lipped smile"
+            >
+            <figcaption>Me politely waiting for Wi-Fi to reconnect</figcaption>
+          </figure>
+          <figure class="meme-card">
+            <img
+              src="images/heavy-breathing-cat.jpg"
+              alt="Fluffy wide-eyed cat staring intensely with heavy breathing caption"
+            >
+            <figcaption>Staring at the loading bar during submission</figcaption>
+          </figure>
+        </div>
+      </section>
 
-    <section id="links">
-      <h2>Useful Websites &amp; Contact</h2>
-      <ul class="links-list">
-        <li>
-          <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
-            MDN Web Docs &ndash; HTML Reference
-          </a>
-          (Comprehensive documentation for modern web standards)
-        </li>
-        <li>
-          <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
-            freeCodeCamp
-          </a>
-          (Interactive tutorials for HTML, CSS, and JavaScript)
-        </li>
-        <li>
-          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-          (Code hosting and collaboration platform)
-        </li>
-        <li>
-          <a href="mailto:shaan.ghosh@rungta.org">
-            Send me an Email (shaan.ghosh@rungta.org)
-          </a>
-        </li>
-      </ul>
-    </section>
-  </main>
+      <section id="links">
+        <div class="sec-head">
+          <span class="sec-num">05</span>
+          <h2>Useful Websites &amp; Contact</h2>
+        </div>
+        <ul class="links-list">
+          <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+              MDN Web Docs &rarr;
+            </a>
+            <small>Reference for HTML5, CSS3 &amp; JavaScript</small>
+          </li>
+          <li>
+            <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+              freeCodeCamp &rarr;
+            </a>
+            <small>Hands-on web development tutorials</small>
+          </li>
+          <li>
+            <a href="https://github.com/shanghostt" target="_blank" rel="noopener noreferrer">
+              GitHub Profile &rarr;
+            </a>
+            <small>github.com/shanghostt</small>
+          </li>
+          <li>
+            <a href="mailto:shaan.ghosh@rungta.org">
+              Send an Email &rarr;
+            </a>
+            <small>shaan.ghosh@rungta.org</small>
+          </li>
+        </ul>
+      </section>
+    </main>
 
-  <footer>
-    <p>
-      &copy; 2026 Shaan Ghosh (RU-26-01716) &bull; Web Development Laboratory (RU-100-01-00002-V2) &bull;
-      Contact: <a href="mailto:shaan.ghosh@rungta.org">shaan.ghosh@rungta.org</a>
-    </p>
-  </footer>
+    <footer>
+      <p>
+        &copy; 2026 Shaan Ghosh (RU-26-01716) &bull; Web Development Laboratory (RU-100-01-00002-V2) &bull;
+        <a href="mailto:shaan.ghosh@rungta.org">shaan.ghosh@rungta.org</a>
+      </p>
+    </footer>
+  </div>
 </body>
 </html>
