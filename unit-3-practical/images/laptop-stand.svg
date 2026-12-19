@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="lbg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#f7f8fa"/>
+      <stop offset="100%" stop-color="#e2e6eb"/>
+    </radialGradient>
+    <linearGradient id="alu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#lbg)"/>
+  <ellipse cx="400" cy="485" rx="260" ry="26" fill="#0f172a" opacity="0.12"/>
+  <!-- Aluminum Stand Base -->
+  <path d="M225 462 L575 462 L550 482 L250 482 Z" fill="url(#alu)"/>
+  <!-- Stand Riser -->
+  <path d="M350 462 L405 330 L455 330 L420 462 Z" fill="#94a3b8"/>
+  <path d="M342 462 L396 330 L414 330 L368 462 Z" fill="#cbd5e1"/>
+  <!-- Tilted Top Plate -->
+  <polygon points="185,355 565,288 615,310 235,382" fill="url(#alu)"/>
+  <!-- Laptop Lower Deck -->
+  <polygon points="195,332 548,266 602,292 248,360" fill="#cbd5e1"/>
+  <polygon points="195,332 248,360 248,370 195,342" fill="#94a3b8"/>
+  <polygon points="248,360 602,292 602,302 248,370" fill="#64748b"/>
+  <!-- Laptop Screen -->
+  <polygon points="215,105 538,68 552,265 232,326" fill="#334155"/>
+  <polygon points="229,119 524,85 536,253 244,310" fill="url(#lid)"/>
+  <!-- Clean minimal screen content -->
+  <rect x="268" y="162" width="110" height="10" rx="5" fill="#5eead4" opacity="0.88" transform="rotate(-8 268 162)"/>
+  <rect x="272" y="188" width="180" height="8" rx="4" fill="#94a3b8" opacity="0.7" transform="rotate(-8 272 188)"/>
+  <rect x="276" y="210" width="150" height="8" rx="4" fill="#64748b" opacity="0.7" transform="rotate(-8 276 210)"/>
+  <rect x="280" y="236" width="84" height="24" rx="12" fill="#0f766e" transform="rotate(-8 280 236)"/>
+  <!-- Anti-slip lip -->
+  <path d="M235 352 L252 362 L248 370 L230 360 Z" fill="#334155"/>
+</svg>

@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechVista 2026 — Annual College Fest | RISU Bhilai</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #132033;
+      --muted: #4b5c74;
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --accent: #ea580c;
+      --border: #dbe4ee;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    header.site-header {
+      background: linear-gradient(135deg, #0f2942 0%, #0f766e 100%);
+      color: #ffffff;
+      padding: 3rem 1.5rem 2.5rem;
+      text-align: center;
+    }
+
+    .fest-badge {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 0.25rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    header.site-header h1 {
+      margin: 0.2rem 0 0.5rem;
+      font-size: clamp(2rem, 4vw, 3rem);
+      letter-spacing: -0.02em;
+    }
+
+    header.site-header p {
+      max-width: 680px;
+      margin: 0 auto;
+      color: #e2e8f0;
+      font-size: 1.05rem;
+    }
+
+    nav.fest-nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: #0b1e30;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    nav.fest-nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0.85rem 1rem;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.75rem;
+    }
+
+    nav.fest-nav a {
+      color: #f1f5f9;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 0.2rem 0.3rem;
+    }
+
+    nav.fest-nav a:hover,
+    nav.fest-nav a:focus {
+      color: #5eead4;
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+
+    section {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.75rem;
+      scroll-margin-top: 4rem;
+    }
+
+    section h2 {
+      margin-top: 0;
+      color: #0f2942;
+      font-size: 1.55rem;
+      border-left: 4px solid var(--primary);
+      padding-left: 0.75rem;
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+
+    .highlight-card {
+      background-color: #f1f7f6;
+      border: 1px solid #cce3df;
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+    }
+
+    .highlight-card h3 {
+      margin: 0 0 0.25rem;
+      color: var(--primary-dark);
+      font-size: 1.05rem;
+    }
+
+    .highlight-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+
+    figure.gallery-item {
+      margin: 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background-color: #fafcfe;
+    }
+
+    figure.gallery-item img {
+      display: block;
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+
+    figure.gallery-item figcaption {
+      padding: 0.85rem 1rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    figure.gallery-item figcaption strong {
+      display: block;
+      color: var(--ink);
+      margin-bottom: 0.2rem;
+    }
+
+    .media-box {
+      background-color: #f1f5f9;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      margin-top: 1rem;
+    }
+
+    .media-box audio {
+      width: 100%;
+      margin-top: 0.75rem;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+    }
+
+    caption {
+      caption-side: top;
+      text-align: left;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--border);
+      padding: 0.8rem 0.9rem;
+      text-align: left;
+    }
+
+    th {
+      background-color: #0f2942;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f8fbff;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .tag-tech {
+      background-color: #ccfbf1;
+      color: #115e59;
+    }
+
+    .tag-cult {
+      background-color: #ffedd5;
+      color: #9a3412;
+    }
+
+    address {
+      font-style: normal;
+      color: var(--muted);
+    }
+
+    address a {
+      color: var(--primary-dark);
+      font-weight: 600;
+    }
+
+    footer {
+      background-color: #0b1e30;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #5eead4;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <span class="fest-badge">March 20 &ndash; 22, 2026 &bull; Bhilai Campus</span>
+    <h1>TechVista 2026</h1>
+    <p>
+      The annual technical and cultural festival of Rungta International Skills University, Bhilai —
+      bringing together innovators, coders, designers, and performers for three unforgettable days.
+    </p>
+  </header>
+
+  <nav class="fest-nav" aria-label="Fest Sections Navigation">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#media">Audio Teaser</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About TechVista 2026</h2>
+      <p>
+        TechVista is the flagship inter-college festival hosted by the School of Computer Science and Engineering.
+        Across 20+ competitions, live showcases, and expert workshops, students from across the region collaborate
+        to build bold software solutions, showcase robotics prototypes, and celebrate music and campus culture.
+      </p>
+      <div class="highlights-grid">
+        <article class="highlight-card">
+          <h3>24-Hour Hackathon</h3>
+          <p>Solve real-world sustainability, fintech, and campus mobility challenges.</p>
+        </article>
+        <article class="highlight-card">
+          <h3>Robotics Arena</h3>
+          <p>Autonomous rovers, line-followers, and hardware prototyping demonstrations.</p>
+        </article>
+        <article class="highlight-card">
+          <h3>Cultural Night</h3>
+          <p>Live campus bands, dance showcases, and open-air evening performances.</p>
+        </article>
+        <article class="highlight-card">
+          <h3>Workshops &amp; Talks</h3>
+          <p>Hands-on sessions covering web accessibility, AI tools, and cloud deployment.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Event Gallery</h2>
+      <p>Glimpses from our flagship technical arenas, exhibitions, and evening cultural celebrations.</p>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img
+            src="assets/hackathon.svg"
+            alt="Students collaborating on laptops during the TechVista 24-hour coding hackathon in a campus hall"
+          >
+          <figcaption>
+            <strong>CodeSprint Hackathon</strong>
+            Teams brainstorming and shipping working prototypes over 24 hours.
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img
+            src="assets/robotics-expo.svg"
+            alt="Engineering students demonstrating autonomous rover robots at the indoor TechVista robotics exhibition booth"
+          >
+          <figcaption>
+            <strong>Robotics &amp; IoT Expo</strong>
+            Live demonstrations of autonomous rovers and embedded hardware builds.
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img
+            src="assets/cultural-night.svg"
+            alt="Outdoor college concert stage illuminated with warm colorful lights as students enjoy a live band performance"
+          >
+          <figcaption>
+            <strong>Starlight Cultural Night</strong>
+            High-energy live music and student performances closing the festival.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="media">
+      <h2>Official Fest Audio Teaser</h2>
+      <p>Listen to the original 8-second TechVista 2026 opening anthem teaser below using the HTML5 audio player.</p>
+      <div class="media-box">
+        <strong>Track:</strong> TechVista 2026 Opening Jingle (Instrumental Synth Teaser)
+        <audio controls preload="metadata">
+          <source src="assets/fest-teaser.wav" type="audio/wav">
+          Your browser does not support the HTML5 audio element. You can
+          <a href="assets/fest-teaser.wav">download the TechVista teaser audio</a> directly.
+        </audio>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <h2>Festival Schedule</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Three-Day Event Timetable (March 20 &ndash; 22, 2026)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Event Name</th>
+              <th scope="col">Category</th>
+              <th scope="col">Date</th>
+              <th scope="col">Timing</th>
+              <th scope="col">Venue</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Opening Ceremony &amp; Keynote</td>
+              <td><span class="tag tag-tech">General</span></td>
+              <td>March 20, 2026</td>
+              <td>09:30 AM &ndash; 11:00 AM</td>
+              <td>Main Auditorium</td>
+            </tr>
+            <tr>
+              <td>WebCraft UI Design Challenge</td>
+              <td><span class="tag tag-tech">Technical</span></td>
+              <td>March 20, 2026</td>
+              <td>11:30 AM &ndash; 02:30 PM</td>
+              <td>CSE Lab Block B</td>
+            </tr>
+            <tr>
+              <td>CodeSprint 24-Hour Hackathon</td>
+              <td><span class="tag tag-tech">Technical</span></td>
+              <td>March 20 &ndash; 21, 2026</td>
+              <td>04:00 PM &ndash; 04:00 PM</td>
+              <td>Innovation Center</td>
+            </tr>
+            <tr>
+              <td>Robotics &amp; IoT Exhibition</td>
+              <td><span class="tag tag-tech">Technical</span></td>
+              <td>March 21, 2026</td>
+              <td>10:00 AM &ndash; 04:00 PM</td>
+              <td>Exhibition Hall A</td>
+            </tr>
+            <tr>
+              <td>Battle of Bands &amp; Dance Showcase</td>
+              <td><span class="tag tag-cult">Cultural</span></td>
+              <td>March 21, 2026</td>
+              <td>06:00 PM &ndash; 09:30 PM</td>
+              <td>Open-Air Amphitheatre</td>
+            </tr>
+            <tr>
+              <td>Project Pitch Finals &amp; Awards</td>
+              <td><span class="tag tag-tech">General</span></td>
+              <td>March 22, 2026</td>
+              <td>10:30 AM &ndash; 01:00 PM</td>
+              <td>Main Auditorium</td>
+            </tr>
+            <tr>
+              <td>Starlight Cultural Finale</td>
+              <td><span class="tag tag-cult">Cultural</span></td>
+              <td>March 22, 2026</td>
+              <td>06:30 PM &ndash; 10:00 PM</td>
+              <td>Central Campus Lawn</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Venue &amp; Registration Contact</h2>
+      <address>
+        <strong>Student Organizing Committee &ndash; TechVista 2026</strong><br>
+        School of Computer Science &amp; Engineering, Rungta International Skills University<br>
+        Kohka-Kurud Road, Bhilai, Chhattisgarh, India<br>
+        Email: <a href="mailto:techvista2026@example.com">techvista2026@example.com</a><br>
+        Phone: <a href="tel:+910000000000">+91 00000 00000</a>
+      </address>
+      <p><a href="#top">Back to top &uarr;</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2026 TechVista &ndash; Rungta International Skills University, Bhilai &bull;
+      Web Development Lab Practical 2 (<a href="#schedule">View Schedule</a>)
+    </p>
+  </footer>
+</body>
+</html>

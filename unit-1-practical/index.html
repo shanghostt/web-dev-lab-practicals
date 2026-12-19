@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aarav Verma — Personal Profile</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --text: #1c2430;
+      --muted: #526072;
+      --accent: #1d4ed8;
+      --border: #d9e1ec;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background-color: #162447;
+      color: #ffffff;
+      padding: 2rem 1.25rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 0.35rem;
+      font-size: 2rem;
+    }
+
+    header p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 1rem;
+    }
+
+    nav {
+      background-color: #1f3360;
+      padding: 0.75rem 1rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      margin: 0 0.85rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      color: #93c5fd;
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 920px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+
+    section {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #162447;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 0.45rem;
+      font-size: 1.35rem;
+    }
+
+    .intro-layout {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .profile-photo {
+      border-radius: 10px;
+      border: 3px solid #e2e8f0;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .intro-text {
+      flex: 1;
+      min-width: 240px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+    }
+
+    caption {
+      caption-side: top;
+      text-align: left;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--border);
+      padding: 0.7rem 0.85rem;
+      text-align: left;
+    }
+
+    th {
+      background-color: #eef3fb;
+      color: #162447;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f9fbfe;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    .links-list a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .links-list a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.25rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Aarav Verma</h1>
+    <p>B.Tech Computer Science &amp; Engineering Student &bull; Rungta International Skills University, Bhilai</p>
+  </header>
+
+  <nav aria-label="Primary Navigation">
+    <a href="#introduction">Introduction</a>
+    <a href="#education">Education</a>
+    <a href="#interests">Interests</a>
+    <a href="#links">Useful Links</a>
+  </nav>
+
+  <main>
+    <section id="introduction">
+      <h2>Introduction</h2>
+      <div class="intro-layout">
+        <img
+          src="profile.jpg"
+          alt="Portrait photograph of Aarav Verma, a computer science undergraduate student"
+          width="180"
+          height="180"
+          class="profile-photo"
+        >
+        <div class="intro-text">
+          <p>
+            Hello! I am <strong>Aarav Verma</strong>, a first-year B.Tech Computer Science &amp; Engineering student
+            at <em>Rungta International Skills University, Bhilai</em>. I enjoy learning how clean, accessible
+            web applications are built using foundational technologies like HTML5, CSS3, and JavaScript.
+          </p>
+          <p>
+            This personal profile page was developed for <strong>Practical 1 (Unit 1: HTML Fundamentals)</strong>
+            of the Web Development Laboratory (<code>RU-100-01-00002-V2</code>).
+          </p>
+          <p>
+            Email:
+            <a href="mailto:aarav.verma@example.com?subject=Hello%20from%20your%20Profile%20Page">
+              aarav.verma@example.com
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <table>
+        <caption>Academic Qualifications Summary</caption>
+        <thead>
+          <tr>
+            <th scope="col">Qualification</th>
+            <th scope="col">Institution / Board</th>
+            <th scope="col">Year</th>
+            <th scope="col">Score / Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B.Tech in Computer Science &amp; Engineering</td>
+            <td>Rungta International Skills University, Bhilai</td>
+            <td>2025 &ndash; 2029</td>
+            <td>Pursuing (Semester II)</td>
+          </tr>
+          <tr>
+            <td>Higher Secondary (Class XII &ndash; Science)</td>
+            <td>Central Board of Secondary Education (CBSE)</td>
+            <td>2025</td>
+            <td>91.4%</td>
+          </tr>
+          <tr>
+            <td>Secondary School (Class X)</td>
+            <td>Central Board of Secondary Education (CBSE)</td>
+            <td>2023</td>
+            <td>93.8%</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="interests">
+      <h2>Interests &amp; Hobbies</h2>
+      <ul>
+        <li><strong>Web Development:</strong> Building semantic, accessible, and responsive web pages.</li>
+        <li><strong>Problem Solving:</strong> Practicing data structures, algorithms, and logic puzzles.</li>
+        <li><strong>Open Source &amp; Git:</strong> Collaborating on student repositories and learning version control.</li>
+        <li><strong>UI Design:</strong> Exploring typography, color contrast, and minimalist layouts.</li>
+        <li><strong>Badminton &amp; Reading:</strong> Staying active outdoors and reading technology blogs.</li>
+      </ul>
+    </section>
+
+    <section id="links">
+      <h2>Useful Websites &amp; Contact</h2>
+      <ul class="links-list">
+        <li>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+            MDN Web Docs &ndash; HTML Reference
+          </a>
+          (Comprehensive documentation for modern web standards)
+        </li>
+        <li>
+          <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+            freeCodeCamp
+          </a>
+          (Interactive tutorials for HTML, CSS, and JavaScript)
+        </li>
+        <li>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+          (Code hosting and collaboration platform)
+        </li>
+        <li>
+          <a href="mailto:aarav.verma@example.com">
+            Send me an Email (aarav.verma@example.com)
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2026 Aarav Verma &bull; Web Development Laboratory (RU-100-01-00002-V2) &bull;
+      Contact: <a href="mailto:aarav.verma@example.com">aarav.verma@example.com</a>
+    </p>
+  </footer>
+</body>
+</html>

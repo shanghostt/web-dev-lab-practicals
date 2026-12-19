@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Marks Calculator — Unit 4 JavaScript Practical</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <p class="course-tag">Unit 4 &bull; JavaScript Fundamentals (RU-100-01-00002-V2)</p>
+      <h1>Interactive Student Marks Calculator</h1>
+      <p class="subtitle">
+        Enter a student&rsquo;s name and marks (0&ndash;100) across five subjects to compute total marks,
+        percentage, grade, and pass/fail result.
+      </p>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <section class="card" aria-labelledby="form-heading">
+      <h2 id="form-heading">Enter Student Details</h2>
+
+      <form id="marks-form" novalidate>
+        <div class="field-group">
+          <label for="student-name">Student Name</label>
+          <input
+            type="text"
+            id="student-name"
+            name="studentName"
+            placeholder="e.g., Aarav Verma"
+            autocomplete="name"
+            required
+          >
+          <span class="field-error" id="error-student-name" role="alert"></span>
+        </div>
+
+        <fieldset class="subjects-fieldset">
+          <legend>Subject Marks (Out of 100 each)</legend>
+
+          <div class="subjects-grid">
+            <div class="field-group">
+              <label for="subject-html">HTML &amp; Web Fundamentals</label>
+              <input type="number" id="subject-html" min="0" max="100" step="0.5" placeholder="0 - 100" required>
+              <span class="field-error" id="error-subject-html" role="alert"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="subject-css">CSS &amp; Responsive Design</label>
+              <input type="number" id="subject-css" min="0" max="100" step="0.5" placeholder="0 - 100" required>
+              <span class="field-error" id="error-subject-css" role="alert"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="subject-js">JavaScript Programming</label>
+              <input type="number" id="subject-js" min="0" max="100" step="0.5" placeholder="0 - 100" required>
+              <span class="field-error" id="error-subject-js" role="alert"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="subject-dbms">Database Management (DBMS)</label>
+              <input type="number" id="subject-dbms" min="0" max="100" step="0.5" placeholder="0 - 100" required>
+              <span class="field-error" id="error-subject-dbms" role="alert"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="subject-cn">Computer Networks</label>
+              <input type="number" id="subject-cn" min="0" max="100" step="0.5" placeholder="0 - 100" required>
+              <span class="field-error" id="error-subject-cn" role="alert"></span>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="form-error-banner" id="form-error-banner" hidden role="alert"></div>
+
+        <div class="actions">
+          <button type="button" id="calculate-btn" class="btn btn-primary">Calculate Result</button>
+          <button type="button" id="reset-btn" class="btn btn-secondary">Reset Form</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card result-card" aria-labelledby="result-heading" aria-live="polite">
+      <h2 id="result-heading">Calculated Result</h2>
+
+      <div id="result-placeholder" class="placeholder-box">
+        <p>Submit valid marks on the left and click <strong>Calculate Result</strong> to view the report card.</p>
+      </div>
+
+      <div id="result-content" hidden>
+        <div class="result-header">
+          <div>
+            <p class="label">Student Name</p>
+            <p id="out-name" class="student-display"></p>
+          </div>
+          <span id="out-status" class="status-pill"></span>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-tile">
+            <span class="metric-label">Total Marks</span>
+            <strong id="out-total" class="metric-value">0 / 500</strong>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Percentage</span>
+            <strong id="out-percentage" class="metric-value">0.00%</strong>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Grade</span>
+            <strong id="out-grade" class="metric-value">-</strong>
+          </div>
+        </div>
+
+        <p id="out-remark" class="remark-text"></p>
+
+        <div class="table-wrap">
+          <table class="breakdown-table">
+            <thead>
+              <tr>
+                <th scope="col">Subject</th>
+                <th scope="col">Marks Obtained</th>
+                <th scope="col">Max Marks</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody id="out-breakdown-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="grading-scale">
+        <h3>Grading Scale Reference</h3>
+        <ul>
+          <li><strong>A+:</strong> 90% &ndash; 100%</li>
+          <li><strong>A:</strong> 80% &ndash; 89.99%</li>
+          <li><strong>B+:</strong> 70% &ndash; 79.99%</li>
+          <li><strong>B:</strong> 60% &ndash; 69.99%</li>
+          <li><strong>C:</strong> 50% &ndash; 59.99%</li>
+          <li><strong>D:</strong> 40% &ndash; 49.99%</li>
+          <li><strong>F:</strong> Below 40% (or any subject below 35)</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Web Development Laboratory &bull; Practical 4 &ndash; Interactive Student Marks Calculator</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
