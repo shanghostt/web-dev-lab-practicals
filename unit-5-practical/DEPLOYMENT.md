@@ -34,7 +34,7 @@ unit-5-practical/
 1. Open your repository on GitHub → **Settings → Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch** → `main` → `/ (root)` and click **Save**.
 3. Your portfolio will be accessible at:
-   `https://<your-username>.github.io/<repo-name>/unit-5-practical/`
+   `https://shanghostt.github.io/web-dev-lab-practicals/unit-5-practical/`
    (All five practicals will also be live under their folder names!)
 
 ## Post-Deployment Verification Checklist

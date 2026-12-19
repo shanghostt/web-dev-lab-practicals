@@ -1,5 +1,8 @@
 # Web Development Laboratory — Unit-Wise Practicals
 
+**Student:** Shaan Ghosh  
+**ERP ID:** `RU-26-01716`  
+**Email:** `shaan.ghosh@rungta.org`  
 **University:** Rungta International Skills University, Bhilai  
 **School:** School of Computer Science and Engineering  
 **Course:** Web Development: HTML, CSS, and JavaScript (`RU-100-01-00002-V2` | Set C)
@@ -14,13 +17,9 @@
 | [`unit-4-practical`](./unit-4-practical) | Practical 4 – Unit 4: JavaScript Fundamentals | Interactive Student Marks Calculator with 5-subject validation, `addEventListener()`, conditional grading, and dynamic DOM output | `unit-4-practical/index.html` |
 | [`unit-5-practical`](./unit-5-practical) | Practical 5 – Unit 5: Web Hosting and Deployment | Personal Portfolio Website organized into `css/`, `js/`, and `images/`, ready for Netlify, Vercel, or GitHub Pages | `unit-5-practical/index.html` |
 
-## Before Final Submission
+## Optional Customization
 
-Replace the placeholder student details (`Aarav Verma`, `aarav.verma@example.com`, `your-username`, and sample marks/education details) in:
-- `unit-1-practical/index.html`
-- `unit-5-practical/index.html`
-
-(And optionally replace `profile.jpg` in `unit-1-practical/` and `unit-5-practical/images/` with your own photo.)
+Replace the sample education percentages in `unit-1-practical/index.html` (and optionally `profile.jpg` in `unit-1-practical/` and `unit-5-practical/images/`) with your own records and photo if desired.
 
 ## Deploying Practical 5
 
