@@ -366,6 +366,74 @@ input.is-invalid {
   font-size: 0.86rem;
 }
 
+/* Subtle Dashboard Animations */
+@keyframes panelIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes resultPop {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes shakeX {
+  0%, 100% { transform: translateX(0); }
+  22% { transform: translateX(-6px); }
+  44% { transform: translateX(6px); }
+  66% { transform: translateX(-4px); }
+  88% { transform: translateX(4px); }
+}
+
+.page-header h1,
+.page-header .subtitle {
+  animation: panelIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.card {
+  animation: panelIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.result-card {
+  animation-delay: 0.1s;
+}
+
+.result-animate {
+  animation: resultPop 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.shake-error {
+  animation: shakeX 0.35s ease;
+}
+
+.metric-tile {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metric-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 @media (max-width: 880px) {
   .layout {
     grid-template-columns: 1fr;

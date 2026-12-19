@@ -366,6 +366,58 @@
       text-decoration: none;
     }
 
+    /* Subtle Editorial Animations */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .sidebar {
+      animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    main section {
+      animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    main section:nth-child(1) { animation-delay: 0.06s; }
+    main section:nth-child(2) { animation-delay: 0.14s; }
+    main section:nth-child(3) { animation-delay: 0.22s; }
+    main section:nth-child(4) { animation-delay: 0.3s; }
+    main section:nth-child(5) { animation-delay: 0.38s; }
+
+    ul.interests-grid li,
+    ul.links-list li {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    ul.interests-grid li:hover,
+    ul.links-list li:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+
+    .profile-photo {
+      transition: transform 0.35s ease;
+    }
+
+    .profile-photo:hover {
+      transform: scale(1.02);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
     @media (max-width: 900px) {
       .page-shell {
         grid-template-columns: 1fr;

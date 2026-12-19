@@ -83,3 +83,26 @@ if (contactForm && formFeedback) {
     contactForm.reset();
   });
 }
+
+// Smooth scroll-reveal animation (with safe fallback)
+const revealTargets = Array.from(
+  document.querySelectorAll(".skill-card, .project-card, .meme-card, .contact-bento")
+);
+
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  revealTargets.forEach((el) => el.classList.add("reveal-item"));
+
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 }
+  );
+
+  revealTargets.forEach((el) => revealObserver.observe(el));
+}

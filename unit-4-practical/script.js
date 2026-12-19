@@ -85,6 +85,9 @@ function validateInputs() {
     formErrorBanner.textContent =
       "Please fix the highlighted fields before calculating the result.";
     formErrorBanner.hidden = false;
+    formErrorBanner.classList.remove("shake-error");
+    void formErrorBanner.offsetWidth;
+    formErrorBanner.classList.add("shake-error");
   }
 
   return { valid: isValid, name: trimmedName, scores };
@@ -191,6 +194,9 @@ function renderResult(name, scores, summary, evaluation) {
 
   resultPlaceholder.hidden = true;
   resultContent.hidden = false;
+  resultContent.classList.remove("result-animate");
+  void resultContent.offsetWidth;
+  resultContent.classList.add("result-animate");
 }
 
 function formatNumber(num) {
