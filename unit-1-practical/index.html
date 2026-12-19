@@ -150,6 +150,35 @@
       text-decoration: underline;
     }
 
+    .memes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1rem;
+      margin-top: 0.75rem;
+    }
+
+    figure.meme-card {
+      margin: 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background-color: #f9fbfe;
+    }
+
+    figure.meme-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    figure.meme-card figcaption {
+      padding: 0.55rem 0.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+      font-weight: 600;
+    }
+
     footer {
       text-align: center;
       padding: 1.25rem;
@@ -175,6 +204,7 @@
     <a href="#introduction">Introduction</a>
     <a href="#education">Education</a>
     <a href="#interests">Interests</a>
+    <a href="#memes">Cat Memes</a>
     <a href="#links">Useful Links</a>
   </nav>
 
@@ -252,6 +282,40 @@
         <li><strong>Judo:</strong> Practicing discipline, balance, and martial arts techniques.</li>
         <li><strong>Science and Technology:</strong> Exploring emerging technologies, gadgets, and modern web development.</li>
       </ul>
+    </section>
+
+    <section id="memes">
+      <h2>Fun Corner: Cat Memes</h2>
+      <p>A few relatable coding and student-life cat memes to keep things light.</p>
+      <div class="memes-grid">
+        <figure class="meme-card">
+          <img
+            src="images/cat-meme-css.svg"
+            alt="Panicked orange cat meme saying me moves one div 2px, CSS destroys the entire page"
+            width="600"
+            height="450"
+          >
+          <figcaption>Every CSS layout session ever</figcaption>
+        </figure>
+        <figure class="meme-card">
+          <img
+            src="images/cat-meme-semicolon.svg"
+            alt="Suspicious tuxedo cat wearing sunglasses meme about code running on the first try with zero errors"
+            width="600"
+            height="450"
+          >
+          <figcaption>Zero errors on the first try?</figcaption>
+        </figure>
+        <figure class="meme-card">
+          <img
+            src="images/cat-meme-judo.svg"
+            alt="Sleepy gray loaf cat wearing a judo black belt next to popcorn meme about being in loaf mode after swimming, judo, and movies"
+            width="600"
+            height="450"
+          >
+          <figcaption>Post-judo &amp; swimming mood</figcaption>
+        </figure>
+      </div>
     </section>
 
     <section id="links">
