@@ -60,5 +60,5 @@
   <text x="84" y="67" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">CODESPRINT 2026</text>
   <!-- Title bottom -->
   <text x="400" y="428" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800">24-Hour Coding Hackathon</text>
-  <text x="400" y="458" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="16">Build &bull; Collaborate &bull; Ship Working Prototypes</text>
+  <text x="400" y="458" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="16">Build • Collaborate • Ship Working Prototypes</text>
 </svg>

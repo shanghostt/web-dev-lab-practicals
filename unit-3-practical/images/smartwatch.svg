@@ -34,7 +34,7 @@
   <circle cx="400" cy="300" r="88" fill="none" stroke="#14b8a6" stroke-width="6" stroke-dasharray="395 555" stroke-linecap="round" transform="rotate(-90 400 300)"/>
   <text x="400" y="286" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700">10:09</text>
   <text x="400" y="316" text-anchor="middle" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2">SAT 19 DEC</text>
-  <text x="400" y="346" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">72 BPM &bull; 8,420</text>
+  <text x="400" y="346" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">72 BPM • 8,420</text>
   <!-- Glass sheen -->
   <path d="M312 225 Q400 185 488 220 L488 205 Q400 175 312 210 Z" fill="#ffffff" opacity="0.1"/>
 </svg>
