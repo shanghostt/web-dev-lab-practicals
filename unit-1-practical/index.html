@@ -284,6 +284,34 @@
       margin-bottom: 0.25rem;
     }
 
+    .movie-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.65rem;
+    }
+
+    .movie-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.28rem 0.72rem;
+      border-radius: 999px;
+      background-color: var(--card);
+      border: 1px solid var(--subtle-rule);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 700;
+      transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .movie-chip:hover {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
     /* Cat Memes Polaroid Grid */
     .memes-grid {
       display: grid;
@@ -548,13 +576,13 @@
               <tr>
                 <td>Higher Secondary (Class XII &ndash; Science)</td>
                 <td>Loyola School, Bilaspur</td>
-                <td>2026</td>
+                <td>2025</td>
                 <td>69%</td>
               </tr>
               <tr>
                 <td>Secondary School (Class X)</td>
                 <td>Loyola School, Bilaspur</td>
-                <td>2024</td>
+                <td>2023</td>
                 <td>75.6%</td>
               </tr>
             </tbody>
@@ -571,6 +599,11 @@
           <li>
             <strong>Watching Movies</strong>
             &ldquo;Just one quick movie&rdquo; turns into a full sci-fi trilogy marathon, no cap.
+            <div class="movie-chips">
+              <a class="movie-chip" href="https://www.imdb.com/title/tt2082197/" target="_blank" rel="noopener noreferrer">Barfi! (IMDb) &nearr;</a>
+              <a class="movie-chip" href="https://www.imdb.com/title/tt0338013/" target="_blank" rel="noopener noreferrer">Eternal Sunshine (IMDb) &nearr;</a>
+              <a class="movie-chip" href="https://www.imdb.com/title/tt12042730/" target="_blank" rel="noopener noreferrer">Project Hail Mary (IMDb) &nearr;</a>
+            </div>
           </li>
           <li>
             <strong>Swimming</strong>
