@@ -3,33 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Student Marks Calculator — Unit 4 JavaScript Practical</title>
+  <title>Student Marks &amp; Grade Evaluation System — RU-100-01-00002-V2</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="page-header">
     <div class="container">
-      <p class="course-tag">Unit 4 &bull; JavaScript Fundamentals (RU-100-01-00002-V2)</p>
-      <h1>Interactive Student Marks Calculator</h1>
+      <p class="institution">Rungta International Skills University, Bhilai</p>
+      <p class="course-tag">School of Computer Science and Engineering &bull; Web Development Laboratory (RU-100-01-00002-V2)</p>
+      <h1>Student Marks &amp; Grade Evaluation System</h1>
       <p class="subtitle">
-        Enter a student&rsquo;s name and marks (0&ndash;100) across five subjects to see if you&rsquo;re
-        locked in, chilling, or lowkey cooked &mdash; instant math, zero judgment.
+        Official Unit 4 practical utility for computing aggregate marks, percentage, division, and letter grade across five prescribed subjects.
       </p>
     </div>
   </header>
 
   <main class="container layout">
-    <section class="card" aria-labelledby="form-heading">
-      <h2 id="form-heading">Enter Student Details</h2>
+    <section class="panel" aria-labelledby="form-heading">
+      <h2 id="form-heading">Examination Marks Entry</h2>
 
       <form id="marks-form" novalidate>
         <div class="field-group">
-          <label for="student-name">Student Name</label>
+          <label for="student-name">Candidate Name <span class="req">*</span></label>
           <input
             type="text"
             id="student-name"
             name="studentName"
-            placeholder="e.g., Shaan Ghosh"
+            placeholder="Enter full name of the candidate"
             autocomplete="name"
             required
           >
@@ -37,80 +37,115 @@
         </div>
 
         <fieldset class="subjects-fieldset">
-          <legend>Subject Marks (Out of 100 each)</legend>
+          <legend>Subject-Wise Marks (Maximum: 100 Marks per Subject)</legend>
 
-          <div class="subjects-grid">
-            <div class="field-group">
-              <label for="subject-html">HTML &amp; Web Fundamentals</label>
-              <input type="number" id="subject-html" min="0" max="100" step="0.5" placeholder="0 - 100" required>
-              <span class="field-error" id="error-subject-html" role="alert"></span>
-            </div>
-
-            <div class="field-group">
-              <label for="subject-css">CSS &amp; Responsive Design</label>
-              <input type="number" id="subject-css" min="0" max="100" step="0.5" placeholder="0 - 100" required>
-              <span class="field-error" id="error-subject-css" role="alert"></span>
-            </div>
-
-            <div class="field-group">
-              <label for="subject-js">JavaScript Programming</label>
-              <input type="number" id="subject-js" min="0" max="100" step="0.5" placeholder="0 - 100" required>
-              <span class="field-error" id="error-subject-js" role="alert"></span>
-            </div>
-
-            <div class="field-group">
-              <label for="subject-dbms">Database Management (DBMS)</label>
-              <input type="number" id="subject-dbms" min="0" max="100" step="0.5" placeholder="0 - 100" required>
-              <span class="field-error" id="error-subject-dbms" role="alert"></span>
-            </div>
-
-            <div class="field-group">
-              <label for="subject-cn">Computer Networks</label>
-              <input type="number" id="subject-cn" min="0" max="100" step="0.5" placeholder="0 - 100" required>
-              <span class="field-error" id="error-subject-cn" role="alert"></span>
-            </div>
-          </div>
+          <table class="entry-table">
+            <thead>
+              <tr>
+                <th scope="col">Subject Code</th>
+                <th scope="col">Subject Title</th>
+                <th scope="col">Marks Obtained (0&ndash;100)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="code-col">CS-101</td>
+                <td><label for="subject-html">HTML &amp; Web Fundamentals</label></td>
+                <td>
+                  <input type="number" id="subject-html" min="0" max="100" step="0.5" placeholder="0 - 100" required>
+                  <span class="field-error" id="error-subject-html" role="alert"></span>
+                </td>
+              </tr>
+              <tr>
+                <td class="code-col">CS-102</td>
+                <td><label for="subject-css">CSS &amp; Responsive Design</label></td>
+                <td>
+                  <input type="number" id="subject-css" min="0" max="100" step="0.5" placeholder="0 - 100" required>
+                  <span class="field-error" id="error-subject-css" role="alert"></span>
+                </td>
+              </tr>
+              <tr>
+                <td class="code-col">CS-103</td>
+                <td><label for="subject-js">JavaScript Programming</label></td>
+                <td>
+                  <input type="number" id="subject-js" min="0" max="100" step="0.5" placeholder="0 - 100" required>
+                  <span class="field-error" id="error-subject-js" role="alert"></span>
+                </td>
+              </tr>
+              <tr>
+                <td class="code-col">CS-104</td>
+                <td><label for="subject-dbms">Database Management Systems</label></td>
+                <td>
+                  <input type="number" id="subject-dbms" min="0" max="100" step="0.5" placeholder="0 - 100" required>
+                  <span class="field-error" id="error-subject-dbms" role="alert"></span>
+                </td>
+              </tr>
+              <tr>
+                <td class="code-col">CS-105</td>
+                <td><label for="subject-cn">Computer Networks</label></td>
+                <td>
+                  <input type="number" id="subject-cn" min="0" max="100" step="0.5" placeholder="0 - 100" required>
+                  <span class="field-error" id="error-subject-cn" role="alert"></span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
         </fieldset>
 
         <div class="form-error-banner" id="form-error-banner" hidden role="alert"></div>
 
         <div class="actions">
           <button type="button" id="calculate-btn" class="btn btn-primary">Calculate Result</button>
-          <button type="button" id="reset-btn" class="btn btn-secondary">Reset Form</button>
+          <button type="button" id="reset-btn" class="btn btn-secondary">Clear Entries</button>
         </div>
       </form>
     </section>
 
-    <section class="card result-card" aria-labelledby="result-heading" aria-live="polite">
-      <h2 id="result-heading">Calculated Result</h2>
+    <section class="panel result-panel" aria-labelledby="result-heading" aria-live="polite">
+      <h2 id="result-heading">Provisional Statement of Marks</h2>
 
       <div id="result-placeholder" class="placeholder-box">
-        <p>Submit valid marks on the left and click <strong>Calculate Result</strong> to view the report card.</p>
+        <p>No evaluation generated yet. Enter valid marks for all five subjects and click <strong>Calculate Result</strong>.</p>
       </div>
 
       <div id="result-content" hidden>
-        <div class="result-header">
-          <div>
-            <p class="label">Student Name</p>
-            <p id="out-name" class="student-display"></p>
-          </div>
-          <span id="out-status" class="status-pill"></span>
-        </div>
+        <table class="summary-meta">
+          <tbody>
+            <tr>
+              <th scope="row">Candidate Name</th>
+              <td id="out-name" class="candidate-name"></td>
+            </tr>
+            <tr>
+              <th scope="row">Result Status</th>
+              <td><span id="out-status" class="status-badge"></span></td>
+            </tr>
+            <tr>
+              <th scope="row">Classification</th>
+              <td id="out-division"></td>
+            </tr>
+            <tr>
+              <th scope="row">Evaluated On</th>
+              <td id="out-timestamp"></td>
+            </tr>
+          </tbody>
+        </table>
 
-        <div class="metrics-grid">
-          <div class="metric-tile">
-            <span class="metric-label">Total Marks</span>
-            <strong id="out-total" class="metric-value">0 / 500</strong>
-          </div>
-          <div class="metric-tile">
-            <span class="metric-label">Percentage</span>
-            <strong id="out-percentage" class="metric-value">0.00%</strong>
-          </div>
-          <div class="metric-tile">
-            <span class="metric-label">Grade</span>
-            <strong id="out-grade" class="metric-value">-</strong>
-          </div>
-        </div>
+        <table class="metrics-table">
+          <thead>
+            <tr>
+              <th scope="col">Aggregate Marks</th>
+              <th scope="col">Percentage</th>
+              <th scope="col">Grade Awarded</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td id="out-total" class="metric-cell">0 / 500</td>
+              <td id="out-percentage" class="metric-cell">0.00%</td>
+              <td id="out-grade" class="metric-cell grade-cell">-</td>
+            </tr>
+          </tbody>
+        </table>
 
         <p id="out-remark" class="remark-text"></p>
 
@@ -118,34 +153,47 @@
           <table class="breakdown-table">
             <thead>
               <tr>
-                <th scope="col">Subject</th>
-                <th scope="col">Marks Obtained</th>
-                <th scope="col">Max Marks</th>
-                <th scope="col">Status</th>
+                <th scope="col">Subject Title</th>
+                <th scope="col" class="num">Obtained</th>
+                <th scope="col" class="num">Maximum</th>
+                <th scope="col" class="center">Outcome</th>
               </tr>
             </thead>
             <tbody id="out-breakdown-body"></tbody>
           </table>
         </div>
+
+        <div class="print-row no-print">
+          <button type="button" id="print-btn" class="btn btn-secondary">Print Statement</button>
+        </div>
       </div>
 
       <div class="grading-scale">
-        <h3>Grading Scale Reference</h3>
-        <ul>
-          <li><strong>A+:</strong> 90% &ndash; 100%</li>
-          <li><strong>A:</strong> 80% &ndash; 89.99%</li>
-          <li><strong>B+:</strong> 70% &ndash; 79.99%</li>
-          <li><strong>B:</strong> 60% &ndash; 69.99%</li>
-          <li><strong>C:</strong> 50% &ndash; 59.99%</li>
-          <li><strong>D:</strong> 40% &ndash; 49.99%</li>
-          <li><strong>F:</strong> Below 40% (or any subject below 35)</li>
-        </ul>
+        <h3>Prescribed Grading Criteria</h3>
+        <table class="criteria-table">
+          <thead>
+            <tr>
+              <th scope="col">Grade</th>
+              <th scope="col">Percentage Range</th>
+              <th scope="col">Classification</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>A+</td><td>90.00% &ndash; 100.00%</td><td>First Division with Distinction</td></tr>
+            <tr><td>A</td><td>80.00% &ndash; 89.99%</td><td>First Division with Distinction</td></tr>
+            <tr><td>B+</td><td>70.00% &ndash; 79.99%</td><td>First Division</td></tr>
+            <tr><td>B</td><td>60.00% &ndash; 69.99%</td><td>First Division</td></tr>
+            <tr><td>C</td><td>50.00% &ndash; 59.99%</td><td>Second Division</td></tr>
+            <tr><td>D</td><td>40.00% &ndash; 49.99%</td><td>Third Division (Pass)</td></tr>
+            <tr><td>F</td><td>Below 40.00% or any subject &lt; 35</td><td>Fail</td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
   </main>
 
   <footer class="page-footer">
-    <p>&copy; 2026 Web Development Laboratory &bull; Practical 4 &ndash; Interactive Student Marks Calculator</p>
+    <p>&copy; 2026 School of Computer Science &amp; Engineering, Rungta International Skills University, Bhilai &bull; Practical 4 (RU-100-01-00002-V2)</p>
   </footer>
 
   <script src="script.js"></script>

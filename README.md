@@ -2,7 +2,7 @@
 
 **Student:** Shaan Ghosh  
 **ERP ID:** `RU-26-01716`  
-**Email:** `shaan.ghosh@rungta.org`  
+**Email:** `shanghosh350@gmail.com`  
 **University:** Rungta International Skills University, Bhilai  
 **School:** School of Computer Science and Engineering  
 **Course:** Web Development: HTML, CSS, and JavaScript (`RU-100-01-00002-V2` | Set C)

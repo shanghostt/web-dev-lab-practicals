@@ -3,11 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal web developer portfolio of Shaan Ghosh (ERP: RU-26-01716), B.Tech CSE student at Rungta International Skills University, Bhilai.">
+  <meta name="description" content="Creative personal portfolio of Shaan Ghosh (ERP: RU-26-01716), B.Tech CSE student at Rungta International Skills University, Bhilai.">
   <title>Shaan Ghosh — Personal Portfolio</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <!-- Ambient cursor spotlight -->
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="nav-pill">
       <a href="#intro" class="logo">Shaan<span>.</span></a>
@@ -27,6 +32,7 @@
 
       <nav id="primary-nav" class="primary-nav" aria-label="Portfolio Navigation">
         <a href="#intro">Home</a>
+        <a href="#lore">Lore</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#memes">Memes</a>
@@ -36,25 +42,28 @@
   </header>
 
   <main>
-    <!-- Bento Hero Section -->
+    <!-- Hero Bento -->
     <section id="intro" class="hero">
       <div class="container">
         <div class="bento-hero">
           <div class="bento-card hero-copy">
             <p class="status-dot"><span></span> B.Tech CSE (2026&ndash;2030) &bull; Locked in from Bhilai</p>
-            <h1>Hi, I&rsquo;m <em>Shaan Ghosh</em>. Building clean, modern web experiences.</h1>
+            <h1>
+              Hey, I&rsquo;m <em>Shaan Ghosh</em>.<br>
+              <span class="role-line">Currently: <strong id="role-rotator">CS Undergrad</strong></span>
+            </h1>
             <p class="hero-lead">
-              Computer Science undergrad building clean, responsive web apps &mdash; powered by semantic HTML,
-              stubborn CSS debugging (&ldquo;it worked on my machine&rdquo;), and occasional judo throws.
-              Outside of code: sci-tech, swimming, and movie marathons.
+              Building clean, responsive web experiences with semantic HTML, stubborn CSS debugging
+              (&ldquo;it worked on my machine&rdquo;), and interactive JavaScript. When I close VS Code:
+              swimming laps, throwing folks on the judo mat, and disappearing into movie marathons.
             </p>
             <div class="hero-actions">
-              <a href="#projects" class="btn btn-primary">Explore Projects &rarr;</a>
-              <a href="#contact" class="btn btn-outline">Contact Me</a>
+              <a href="#projects" class="btn btn-primary">Explore Builds &rarr;</a>
+              <a href="#contact" class="btn btn-outline">Say Hello</a>
             </div>
           </div>
 
-          <div class="bento-card hero-photo-card">
+          <div class="bento-card hero-photo-card" data-tilt>
             <img
               src="images/profile.jpg"
               alt="Portrait photograph of Shaan Ghosh"
@@ -63,28 +72,78 @@
             >
             <div class="photo-caption">
               <strong>Shaan Ghosh</strong>
-              <span>ERP: RU-26-01716</span>
+              <span>RU-26-01716</span>
             </div>
           </div>
 
           <div class="bento-stats">
             <div class="stat-tile">
-              <span class="stat-label">University</span>
+              <span class="stat-label">Campus</span>
               <strong>RISU, Bhilai</strong>
             </div>
             <div class="stat-tile">
-              <span class="stat-label">Course Code</span>
+              <span class="stat-label">School</span>
+              <strong>Loyola, Bilaspur</strong>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-label">Course</span>
               <strong>RU-100-01-00002-V2</strong>
             </div>
             <div class="stat-tile">
-              <span class="stat-label">Focus</span>
-              <strong>HTML / CSS / JS</strong>
-            </div>
-            <div class="stat-tile">
-              <span class="stat-label">Hobbies</span>
-              <strong>Judo &bull; Swim &bull; Sci-Tech</strong>
+              <span class="stat-label">Vibe</span>
+              <strong>Curvy UI &amp; Cat Memes</strong>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Kinetic Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HTML5 <b>&#10022;</b> CSS3 <b>&#10022;</b> JAVASCRIPT <b>&#10022;</b> JUDO <b>&#10022;</b> SWIMMING <b>&#10022;</b> SCI-TECH <b>&#10022;</b> BARFI! <b>&#10022;</b> ETERNAL SUNSHINE <b>&#10022;</b> PROJECT HAIL MARY <b>&#10022;</b> CAT MEMES <b>&#10022;</b></span>
+        <span>HTML5 <b>&#10022;</b> CSS3 <b>&#10022;</b> JAVASCRIPT <b>&#10022;</b> JUDO <b>&#10022;</b> SWIMMING <b>&#10022;</b> SCI-TECH <b>&#10022;</b> BARFI! <b>&#10022;</b> ETERNAL SUNSHINE <b>&#10022;</b> PROJECT HAIL MARY <b>&#10022;</b> CAT MEMES <b>&#10022;</b></span>
+      </div>
+    </div>
+
+    <!-- Side Quests / Personal Lore Chapter -->
+    <section id="lore" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">01 &bull; Side Quests</p>
+          <h2>Beyond the Terminal</h2>
+          <p>The actual lore behind the GitHub commits.</p>
+        </div>
+
+        <div class="lore-bento">
+          <article class="lore-card lore-wide" data-tilt>
+            <span class="lore-pill">Watchlist Hall of Fame</span>
+            <h3>Movies That Broke My Brain (in a good way)</h3>
+            <p>&ldquo;Just one quick movie&rdquo; turns into a 3-hour existential rabbit hole, no cap. Tap any title for its IMDb page:</p>
+            <div class="movie-links">
+              <a href="https://www.imdb.com/title/tt2082197/" target="_blank" rel="noopener noreferrer">Barfi! &nearr;</a>
+              <a href="https://www.imdb.com/title/tt0338013/" target="_blank" rel="noopener noreferrer">Eternal Sunshine &nearr;</a>
+              <a href="https://www.imdb.com/title/tt12042730/" target="_blank" rel="noopener noreferrer">Project Hail Mary &nearr;</a>
+            </div>
+          </article>
+
+          <article class="lore-card" data-tilt>
+            <span class="lore-pill">Athletic Arc</span>
+            <h3>Swimming</h3>
+            <p>Endurance laps, clear head, and briefly escaping unread group-chat pings.</p>
+          </article>
+
+          <article class="lore-card" data-tilt>
+            <span class="lore-pill">Mat Discipline</span>
+            <h3>Judo</h3>
+            <p>Balance, focus, and politely reminding gravity who runs the room.</p>
+          </article>
+
+          <article class="lore-card lore-accent" data-tilt>
+            <span class="lore-pill dark-pill">Curiosity Engine</span>
+            <h3>Science &amp; Technology</h3>
+            <p>Exploring how things work, breaking my own code locally, and calling it &ldquo;research.&rdquo;</p>
+          </article>
         </div>
       </div>
     </section>
@@ -93,9 +152,9 @@
     <section id="skills" class="section">
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow">01 &bull; Capabilities</p>
+          <p class="eyebrow">02 &bull; Capabilities</p>
           <h2>Technical Skills</h2>
-          <p>Core technologies and tools I use to design, build, and deploy web projects.</p>
+          <p>Core technologies I use to ship clean, responsive sites.</p>
         </div>
 
         <div class="skills-grid">
@@ -115,7 +174,7 @@
               <h3>CSS3 &amp; Responsive Design</h3>
               <span>85%</span>
             </div>
-            <p>Flexbox, CSS Grid, bento layouts, custom properties, transitions, and mobile-first media queries.</p>
+            <p>Flexbox, CSS Grid, bento layouts, custom properties, keyframe animations, and media queries.</p>
             <div class="skill-meter" aria-label="Proficiency 85 percent">
               <span style="width: 85%"></span>
             </div>
@@ -126,7 +185,7 @@
               <h3>JavaScript (ES6+)</h3>
               <span>78%</span>
             </div>
-            <p>DOM manipulation, event listeners, client-side validation, functions, and interactive UI state.</p>
+            <p>DOM manipulation, event listeners, client-side validation, scroll observers, and interactive UI.</p>
             <div class="skill-meter" aria-label="Proficiency 78 percent">
               <span style="width: 78%"></span>
             </div>
@@ -150,68 +209,68 @@
     <section id="projects" class="section">
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow">02 &bull; Selected Work</p>
+          <p class="eyebrow">03 &bull; Selected Work</p>
           <h2>Academic &amp; Lab Projects</h2>
-          <p>Interactive practicals built during the Web Development Laboratory.</p>
+          <p>Hover any card to tilt &mdash; tap to launch each practical.</p>
         </div>
 
         <div class="projects-bento">
-          <article class="project-card project-featured">
+          <article class="project-card project-featured" data-tilt>
             <img src="images/project-fest.svg" alt="TechVista 2026 college fest webpage preview">
             <div class="project-body">
               <span class="project-tag">HTML5 &bull; Unit 2</span>
               <h3>TechVista 2026 Fest Portal</h3>
-              <p>Multi-section college fest webpage featuring an image gallery, embedded HTML5 audio teaser player, smooth anchor navigation, and full event timetable.</p>
-              <a href="../unit-2-practical/index.html" class="project-link">Open Project &rarr;</a>
+              <p>Multi-section college fest webpage with real Wikimedia open-source photography, an embedded HTML5 audio teaser, smooth nav, and event timetable.</p>
+              <a href="../unit-2-practical/index.html" class="project-link">Launch Project &rarr;</a>
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" data-tilt>
             <img src="images/project-store.jpg" alt="NovaDesk minimalist product showcase preview">
             <div class="project-body">
               <span class="project-tag">CSS3 Grid &bull; Unit 3</span>
               <h3>NovaDesk Product Showcase</h3>
-              <p>Minimalist e-commerce grid with positioned sale badges, hover transitions, and external stylesheet theming.</p>
-              <a href="../unit-3-practical/index.html" class="project-link">Open Project &rarr;</a>
+              <p>Curvy boutique storefront featuring positioned badges, smooth hover transitions, and external stylesheet theming.</p>
+              <a href="../unit-3-practical/index.html" class="project-link">Launch Project &rarr;</a>
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" data-tilt>
             <img src="images/project-calculator.svg" alt="Interactive student marks calculator webpage preview">
             <div class="project-body">
               <span class="project-tag">JavaScript &bull; Unit 4</span>
-              <h3>Student Marks Calculator</h3>
-              <p>Interactive grade calculator with real-time validation, conditional grading logic, and live DOM report generation.</p>
-              <a href="../unit-4-practical/index.html" class="project-link">Open Project &rarr;</a>
+              <h3>Student Marks Evaluation System</h3>
+              <p>Formal institutional grade portal with strict input validation, division classification, and print-ready DOM reporting.</p>
+              <a href="../unit-4-practical/index.html" class="project-link">Launch Project &rarr;</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Fun Corner: Cat Memes Section -->
+    <!-- Cat Memes Gallery -->
     <section id="memes" class="section">
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow">03 &bull; Fun Corner</p>
+          <p class="eyebrow">04 &bull; Intermission</p>
           <h2>Internet Cat Memes</h2>
-          <p>A separate set of cat memes from Unit 1 (saved locally so they never break offline).</p>
+          <p>Mandatory serotonin break before the contact form (different set from Unit 1).</p>
         </div>
 
         <div class="memes-grid">
-          <figure class="meme-card">
+          <figure class="meme-card" data-tilt>
             <img src="images/victory-cat.jpg" alt="Small black cat sitting triumphantly on top of a deflated giant inflatable cat with caption victory">
             <figcaption>Finally fixing a bug after 3 hours</figcaption>
           </figure>
-          <figure class="meme-card">
+          <figure class="meme-card" data-tilt>
             <img src="images/fridge-cat.jpg" alt="Cat looking closely at camera with caption about reopening an empty fridge 40 seconds later expecting a plot twist">
             <figcaption>Late-night coding snack logic</figcaption>
           </figure>
-          <figure class="meme-card">
+          <figure class="meme-card" data-tilt>
             <img src="images/thumbs-up-cat.jpg" alt="White cat giving an edited thumbs up with its paw">
             <figcaption>Me pushing to GitHub with zero warnings</figcaption>
           </figure>
-          <figure class="meme-card">
+          <figure class="meme-card" data-tilt>
             <img src="images/dangles-cat.jpg" alt="Fluffy gray tabby cat holding a cardboard sign saying If it dangles, it dies">
             <figcaption>Strict hardware cable-management policy</figcaption>
           </figure>
@@ -224,10 +283,10 @@
       <div class="container">
         <div class="contact-bento">
           <div class="contact-info">
-            <p class="eyebrow">04 &bull; Contact</p>
-            <h2>Let&rsquo;s connect and collaborate.</h2>
+            <p class="eyebrow">05 &bull; Say Hi</p>
+            <h2>Let&rsquo;s build something fun.</h2>
             <p>
-              Have feedback on a project, a hackathon idea, or want to connect? Drop a message using the form or reach out directly.
+              Got feedback, a cool movie recommendation, or a project idea? Hit the form for a celebratory confetti pop &mdash; or email me directly.
             </p>
 
             <ul class="contact-list">
@@ -237,7 +296,7 @@
               </li>
               <li>
                 <strong>Email</strong>
-                <a href="mailto:shaan.ghosh@rungta.org">shaan.ghosh@rungta.org</a>
+                <a href="mailto:shanghosh350@gmail.com">shanghosh350@gmail.com</a>
               </li>
               <li>
                 <strong>Location</strong>
@@ -257,13 +316,13 @@
             </div>
             <div class="form-row">
               <label for="contact-email">Email Address</label>
-              <input type="email" id="contact-email" placeholder="shaan.ghosh@rungta.org" required>
+              <input type="email" id="contact-email" placeholder="shanghosh350@gmail.com" required>
             </div>
             <div class="form-row">
               <label for="contact-message">Message</label>
-              <textarea id="contact-message" rows="4" placeholder="Write your message here..." required></textarea>
+              <textarea id="contact-message" rows="4" placeholder="Drop a message, meme, or movie recommendation..." required></textarea>
             </div>
-            <button type="submit" class="btn btn-primary full-width">Send Message</button>
+            <button type="submit" id="send-btn" class="btn btn-primary full-width">Send Message &#10022;</button>
             <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
           </form>
         </div>
