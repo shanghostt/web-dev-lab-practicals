@@ -9,7 +9,7 @@
   --accent: #a3e635;
   --accent-ink: #0b0d10;
   --border: #252b35;
-  --radius: 18px;
+  --radius: 28px;
 }
 
 *,
@@ -241,7 +241,7 @@ img {
   aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: center top;
-  border-radius: 12px;
+  border-radius: 22px;
   border: 1px solid var(--border);
 }
 
@@ -269,8 +269,8 @@ img {
 .stat-tile {
   background-color: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 1rem 1.2rem;
+  border-radius: 22px;
+  padding: 1.1rem 1.3rem;
 }
 
 .stat-label {
@@ -526,8 +526,8 @@ img {
   display: flex;
   justify-content: space-between;
   gap: 1rem;
-  padding: 0.7rem 0.9rem;
-  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
   background-color: var(--bg);
   border: 1px solid var(--border);
   font-size: 0.9rem;
@@ -551,8 +551,8 @@ img {
 .contact-form {
   background-color: var(--bg);
   border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 1.5rem;
+  border-radius: 24px;
+  padding: 1.6rem;
 }
 
 .form-row {
@@ -572,9 +572,9 @@ img {
 .form-row textarea {
   font-family: inherit;
   font-size: 0.95rem;
-  padding: 0.72rem 0.88rem;
+  padding: 0.75rem 1rem;
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 16px;
   color: var(--ink);
   background-color: var(--surface);
 }
