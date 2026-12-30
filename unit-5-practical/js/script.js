@@ -1,18 +1,13 @@
-// Unit 5: Creative Interactive Portfolio Script
+// Unit 5: Portfolio Script (Navigation, Scroll Progress, Contact Validation)
 
 const menuToggle = document.getElementById("menu-toggle");
 const primaryNav = document.getElementById("primary-nav");
-const navLinks = Array.from(primaryNav.querySelectorAll("a"));
+const navLinks = primaryNav ? Array.from(primaryNav.querySelectorAll("a")) : [];
 const sections = Array.from(document.querySelectorAll("main section[id]"));
 const contactForm = document.getElementById("contact-form");
-const sendBtn = document.getElementById("send-btn");
 const formFeedback = document.getElementById("form-feedback");
 const yearEl = document.getElementById("year");
 const progressBar = document.getElementById("scroll-progress");
-const cursorGlow = document.getElementById("cursor-glow");
-const roleRotator = document.getElementById("role-rotator");
-
-const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // Dynamic footer year
 if (yearEl) {
@@ -34,7 +29,7 @@ if (menuToggle && primaryNav) {
   });
 }
 
-// Scroll progress bar + active nav spy
+// Scroll progress bar + active nav link highlight
 function handleScroll() {
   const scrollTop = window.scrollY;
   const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
@@ -58,80 +53,7 @@ function handleScroll() {
 window.addEventListener("scroll", handleScroll, { passive: true });
 handleScroll();
 
-// Subtle cursor spotlight glow
-if (cursorGlow && !prefersReducedMotion) {
-  window.addEventListener(
-    "pointermove",
-    (event) => {
-      cursorGlow.style.setProperty("--mx", `${event.clientX}px`);
-      cursorGlow.style.setProperty("--my", `${event.clientY}px`);
-    },
-    { passive: true }
-  );
-}
-
-// Cycling hero role tagline
-if (roleRotator && !prefersReducedMotion) {
-  const roles = [
-    "CS Undergrad",
-    "CSS Margin Survivor",
-    "Judo Enthusiast",
-    "Lap Swimmer",
-    "Sci-Tech Nerd",
-    "Movie Marathoner",
-  ];
-  let roleIndex = 0;
-
-  setInterval(() => {
-    roleRotator.classList.add("is-swap");
-    setTimeout(() => {
-      roleIndex = (roleIndex + 1) % roles.length;
-      roleRotator.textContent = roles[roleIndex];
-      roleRotator.classList.remove("is-swap");
-    }, 220);
-  }, 2400);
-}
-
-// Subtle 3D tilt on cards
-if (!prefersReducedMotion) {
-  document.querySelectorAll("[data-tilt]").forEach((card) => {
-    card.addEventListener("pointermove", (event) => {
-      const rect = card.getBoundingClientRect();
-      const x = (event.clientX - rect.left) / rect.width - 0.5;
-      const y = (event.clientY - rect.top) / rect.height - 0.5;
-      card.style.transform = `perspective(700px) rotateY(${x * 5}deg) rotateX(${y * -5}deg) translateY(-3px)`;
-    });
-
-    card.addEventListener("pointerleave", () => {
-      card.style.transform = "";
-    });
-  });
-}
-
-// Confetti burst helper for valid form submit
-function launchConfetti(anchorEl) {
-  if (prefersReducedMotion || !anchorEl) return;
-  const rect = anchorEl.getBoundingClientRect();
-  const originX = rect.left + rect.width / 2;
-  const originY = rect.top + rect.height / 2;
-  const colors = ["#a3e635", "#22d3ee", "#facc15", "#f472b6", "#ffffff"];
-
-  for (let i = 0; i < 22; i++) {
-    const piece = document.createElement("span");
-    piece.className = "confetti-piece";
-    const angle = (Math.PI * 2 * i) / 22 + (Math.random() - 0.5) * 0.35;
-    const distance = 60 + Math.random() * 95;
-    piece.style.left = `${originX}px`;
-    piece.style.top = `${originY}px`;
-    piece.style.backgroundColor = colors[i % colors.length];
-    piece.style.setProperty("--dx", `${Math.cos(angle) * distance}px`);
-    piece.style.setProperty("--dy", `${Math.sin(angle) * distance - 45}px`);
-    document.body.appendChild(piece);
-    setTimeout(() => piece.remove(), 900);
-  }
-}
-
-// Contact form validation and celebratory feedback
+// Contact form validation
 if (contactForm && formFeedback) {
   contactForm.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -161,32 +83,8 @@ if (contactForm && formFeedback) {
       return;
     }
 
-    formFeedback.textContent = `W message received, ${name}! Logged in this demo portfolio — zero ghosting here.`;
+    formFeedback.textContent = `Thank you, ${name}. Your message has been validated in this demo form.`;
     formFeedback.classList.add("is-success");
-    launchConfetti(sendBtn);
     contactForm.reset();
   });
-}
-
-// Scroll-reveal observer
-const revealTargets = Array.from(
-  document.querySelectorAll(".lore-card, .skill-card, .project-card, .meme-card, .contact-bento")
-);
-
-if ("IntersectionObserver" in window && !prefersReducedMotion) {
-  revealTargets.forEach((el) => el.classList.add("reveal-item"));
-
-  const revealObserver = new IntersectionObserver(
-    (entries, observer) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.1 }
-  );
-
-  revealTargets.forEach((el) => revealObserver.observe(el));
 }

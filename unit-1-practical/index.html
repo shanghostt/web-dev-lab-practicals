@@ -219,6 +219,7 @@
 
     .meta-box strong {
       font-size: 0.94rem;
+      overflow-wrap: anywhere;
     }
 
     /* Table */
@@ -312,52 +313,6 @@
       color: #ffffff;
     }
 
-    /* Cat Memes Polaroid Grid */
-    .memes-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.25rem;
-      margin-top: 0.75rem;
-    }
-
-    figure.meme-card {
-      margin: 0;
-      border: 1px solid var(--subtle-rule);
-      border-radius: 24px;
-      background-color: #ffffff;
-      padding: 0.65rem 0.65rem 0.9rem;
-      box-shadow: 0 10px 26px rgba(24, 24, 27, 0.08);
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    figure.meme-card:nth-child(odd):hover {
-      transform: rotate(-1deg) translateY(-4px);
-      box-shadow: 0 16px 32px rgba(217, 72, 15, 0.16);
-    }
-
-    figure.meme-card:nth-child(even):hover {
-      transform: rotate(1deg) translateY(-4px);
-      box-shadow: 0 16px 32px rgba(217, 72, 15, 0.16);
-    }
-
-    figure.meme-card img {
-      display: block;
-      width: 100%;
-      height: 235px;
-      object-fit: cover;
-      object-position: center;
-      border-radius: 18px;
-      border: 1px solid var(--subtle-rule);
-    }
-
-    figure.meme-card figcaption {
-      padding-top: 0.65rem;
-      font-size: 0.86rem;
-      color: var(--ink);
-      text-align: center;
-      font-weight: 700;
-    }
-
     /* Links Grid */
     ul.links-list {
       list-style: none;
@@ -408,57 +363,15 @@
       text-decoration: none;
     }
 
-    /* Subtle Editorial Animations */
-    @keyframes fadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(16px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .sidebar {
-      animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
-    }
-
-    main section {
-      animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
-    }
-
-    main section:nth-child(1) { animation-delay: 0.06s; }
-    main section:nth-child(2) { animation-delay: 0.14s; }
-    main section:nth-child(3) { animation-delay: 0.22s; }
-    main section:nth-child(4) { animation-delay: 0.3s; }
-    main section:nth-child(5) { animation-delay: 0.38s; }
-
     ul.interests-grid li,
     ul.links-list li {
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     ul.interests-grid li:hover,
     ul.links-list li:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 26px rgba(24, 24, 27, 0.1);
+      box-shadow: 0 8px 20px rgba(24, 24, 27, 0.08);
       border-color: var(--accent);
-    }
-
-    .profile-photo {
-      transition: transform 0.35s ease;
-    }
-
-    .profile-photo:hover {
-      transform: scale(1.02);
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-      }
     }
 
     @media (max-width: 900px) {
@@ -483,7 +396,6 @@
 
       .meta-strip,
       ul.interests-grid,
-      .memes-grid,
       ul.links-list {
         grid-template-columns: 1fr;
       }
@@ -503,15 +415,14 @@
         >
         <span class="erp-pill">ERP: RU-26-01716</span>
         <h1>Shaan Ghosh</h1>
-        <p>B.Tech CSE &bull; Surviving on curiosity, judo, and Ctrl+Z &bull; RISU, Bhilai</p>
+        <p>B.Tech CSE &bull; Rungta International Skills University, Bhilai</p>
       </header>
 
       <nav aria-label="Primary Navigation">
         <a href="#introduction"><span>01</span> Introduction</a>
         <a href="#education"><span>02</span> Education</a>
         <a href="#interests"><span>03</span> Interests</a>
-        <a href="#memes"><span>04</span> Cat Memes</a>
-        <a href="#links"><span>05</span> Useful Links</a>
+        <a href="#links"><span>04</span> Useful Links</a>
       </nav>
 
       <a class="sidebar-email" href="mailto:shanghosh350@gmail.com?subject=Hello%20from%20your%20Profile%20Page">
@@ -527,8 +438,8 @@
         </div>
         <p class="lead-copy">
           Hello! I am <strong>Shaan Ghosh</strong> (ERP: <code>RU-26-01716</code>), a B.Tech Computer Science
-          &amp; Engineering student at <em>Rungta International Skills University, Bhilai</em>. I build clean,
-          accessible web pages, fight CSS margins at 2 AM, and try to lock in before deadlines hit.
+          &amp; Engineering student at <em>Rungta International Skills University, Bhilai</em>. I enjoy building clean,
+          accessible web pages and strengthening my fundamentals in HTML, CSS, and JavaScript.
         </p>
         <p>
           This personal profile page was developed for <strong>Practical 1 (Unit 1: HTML Fundamentals)</strong>
@@ -598,7 +509,7 @@
         <ul class="interests-grid">
           <li>
             <strong>Watching Movies</strong>
-            &ldquo;Just one quick movie&rdquo; turns into a full sci-fi trilogy marathon, no cap.
+            Enjoying thoughtful dramas and science-fiction films. A few favorites:
             <div class="movie-chips">
               <a class="movie-chip" href="https://www.imdb.com/title/tt2082197/" target="_blank" rel="noopener noreferrer">Barfi! (IMDb) &nearr;</a>
               <a class="movie-chip" href="https://www.imdb.com/title/tt0338013/" target="_blank" rel="noopener noreferrer">Eternal Sunshine (IMDb) &nearr;</a>
@@ -607,60 +518,22 @@
           </li>
           <li>
             <strong>Swimming</strong>
-            Cardio, endurance, and briefly escaping unread group-chat notifications.
+            Builds stamina, focus, and helps unwind after long study sessions.
           </li>
           <li>
             <strong>Judo</strong>
-            Discipline, balance, and politely reminding gravity who&rsquo;s boss.
+            Practicing discipline, balance, and martial arts fundamentals.
           </li>
           <li>
             <strong>Science and Technology</strong>
-            Exploring new tech, breaking my own code locally, and calling it &ldquo;research.&rdquo;
+            Exploring emerging technologies, web development, and hands-on coding projects.
           </li>
         </ul>
       </section>
 
-      <section id="memes">
-        <div class="sec-head">
-          <span class="sec-num">04</span>
-          <h2>Fun Corner: Cat Memes</h2>
-        </div>
-        <p>Four internet cat memes saved locally so they always load cleanly.</p>
-        <div class="memes-grid">
-          <figure class="meme-card">
-            <img
-              src="images/smiling-cat.jpg"
-              alt="Wide-eyed tabby cat smiling goofily at the camera"
-            >
-            <figcaption>Me pretending I understood the lecture</figcaption>
-          </figure>
-          <figure class="meme-card">
-            <img
-              src="images/crying-cat.jpg"
-              alt="White cat with glossy teary eyes — classic crying cat meme"
-            >
-            <figcaption>When the code breaks right before viva</figcaption>
-          </figure>
-          <figure class="meme-card">
-            <img
-              src="images/polite-cat.jpg"
-              alt="Polite white and black cat giving an awkward tight-lipped smile"
-            >
-            <figcaption>Me politely waiting for Wi-Fi to reconnect</figcaption>
-          </figure>
-          <figure class="meme-card">
-            <img
-              src="images/heavy-breathing-cat.jpg"
-              alt="Fluffy wide-eyed cat staring intensely with heavy breathing caption"
-            >
-            <figcaption>Staring at the loading bar during submission</figcaption>
-          </figure>
-        </div>
-      </section>
-
       <section id="links">
         <div class="sec-head">
-          <span class="sec-num">05</span>
+          <span class="sec-num">04</span>
           <h2>Useful Websites &amp; Contact</h2>
         </div>
         <ul class="links-list">
@@ -694,7 +567,7 @@
 
     <footer>
       <p>
-        &copy; 2026 Shaan Ghosh (RU-26-01716) &bull; No unnecessary <code>&lt;div&gt;</code>s were harmed here &bull;
+        &copy; 2026 Shaan Ghosh (RU-26-01716) &bull;
         <a href="mailto:shanghosh350@gmail.com">shanghosh350@gmail.com</a>
       </p>
     </footer>

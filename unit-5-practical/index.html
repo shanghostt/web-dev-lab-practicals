@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Creative personal portfolio of Shaan Ghosh (ERP: RU-26-01716), B.Tech CSE student at Rungta International Skills University, Bhilai.">
+  <meta name="description" content="Personal portfolio of Shaan Ghosh (ERP: RU-26-01716), B.Tech CSE student at Rungta International Skills University, Bhilai.">
   <title>Shaan Ghosh — Personal Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0c10'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-size='18' font-weight='800' fill='%23a3e635'%3ES%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <!-- Scroll progress bar -->
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-  <!-- Ambient cursor spotlight -->
-  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
 
   <header class="site-header">
     <div class="nav-pill">
@@ -32,10 +31,9 @@
 
       <nav id="primary-nav" class="primary-nav" aria-label="Portfolio Navigation">
         <a href="#intro">Home</a>
-        <a href="#lore">Lore</a>
+        <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#memes">Memes</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -47,23 +45,22 @@
       <div class="container">
         <div class="bento-hero">
           <div class="bento-card hero-copy">
-            <p class="status-dot"><span></span> B.Tech CSE (2026&ndash;2030) &bull; Locked in from Bhilai</p>
+            <p class="status-dot"><span></span> B.Tech CSE (2026&ndash;2030) &bull; RISU, Bhilai</p>
             <h1>
-              Hey, I&rsquo;m <em>Shaan Ghosh</em>.<br>
-              <span class="role-line">Currently: <strong id="role-rotator">CS Undergrad</strong></span>
+              Hi, I&rsquo;m <em>Shaan Ghosh</em>.<br>
+              <span class="role-line">B.Tech Computer Science Student</span>
             </h1>
             <p class="hero-lead">
-              Building clean, responsive web experiences with semantic HTML, stubborn CSS debugging
-              (&ldquo;it worked on my machine&rdquo;), and interactive JavaScript. When I close VS Code:
-              swimming laps, throwing folks on the judo mat, and disappearing into movie marathons.
+              I build clean, responsive web experiences with semantic HTML, modern CSS, and vanilla JavaScript.
+              Outside the code editor, I spend my time swimming laps, training in judo, and watching thoughtful science-fiction films.
             </p>
             <div class="hero-actions">
-              <a href="#projects" class="btn btn-primary">Explore Builds &rarr;</a>
-              <a href="#contact" class="btn btn-outline">Say Hello</a>
+              <a href="#projects" class="btn btn-primary">Explore Projects &rarr;</a>
+              <a href="#contact" class="btn btn-outline">Get in Touch</a>
             </div>
           </div>
 
-          <div class="bento-card hero-photo-card" data-tilt>
+          <div class="bento-card hero-photo-card">
             <img
               src="images/profile.jpg"
               alt="Portrait photograph of Shaan Ghosh"
@@ -90,36 +87,45 @@
               <strong>RU-100-01-00002-V2</strong>
             </div>
             <div class="stat-tile">
-              <span class="stat-label">Vibe</span>
-              <strong>Curvy UI &amp; Cat Memes</strong>
+              <span class="stat-label">Focus</span>
+              <strong>Web Development</strong>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Infinite Kinetic Marquee -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>PYTHON <b>&#10022;</b> CSS3 <b>&#10022;</b> JAVASCRIPT <b>&#10022;</b> HTML <b>&#10022;</b> MOVIES <b>&#10022;</b> FUN <b>&#10022;</b> DOOMSCROLLER <b>&#10022;</b> MEMECHAD <b>&#10022;</b> FUNMAXXER <b>&#10022;</b></span>
-        <span>PYTHON <b>&#10022;</b> CSS3 <b>&#10022;</b> JAVASCRIPT <b>&#10022;</b> HTML <b>&#10022;</b> MOVIES <b>&#10022;</b> FUN <b>&#10022;</b> DOOMSCROLLER <b>&#10022;</b> MEMECHAD <b>&#10022;</b> FUNMAXXER <b>&#10022;</b></span>
+    <!-- Simple Accent Strip -->
+    <div class="accent-strip" aria-label="Core technologies and interests">
+      <div class="container accent-strip-inner">
+        <span>HTML5</span>
+        <b>&#10022;</b>
+        <span>CSS3</span>
+        <b>&#10022;</b>
+        <span>JavaScript</span>
+        <b>&#10022;</b>
+        <span>Python</span>
+        <b>&#10022;</b>
+        <span>Responsive Design</span>
+        <b>&#10022;</b>
+        <span>Git &amp; GitHub</span>
       </div>
     </div>
 
-    <!-- Side Quests / Personal Lore Chapter -->
-    <section id="lore" class="section">
+    <!-- About / Interests Bento -->
+    <section id="about" class="section">
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow">01 &bull; Side Quests</p>
-          <h2>Beyond the Terminal</h2>
-          <p>The actual lore behind the GitHub commits.</p>
+          <p class="eyebrow">01 &bull; About</p>
+          <h2>Beyond the Classroom</h2>
+          <p>Interests and disciplines outside of coursework and coding.</p>
         </div>
 
-        <div class="lore-bento">
-          <article class="lore-card lore-wide" data-tilt>
-            <span class="lore-pill">Watchlist Hall of Fame</span>
-            <h3>Movies That Broke My Brain (in a good way)</h3>
-            <p>&ldquo;Just one quick movie&rdquo; turns into a 3-hour existential rabbit hole, no cap. Tap any title for its IMDb page:</p>
+        <div class="about-bento">
+          <article class="about-card about-wide">
+            <span class="about-pill">Cinema</span>
+            <h3>Favorite Films</h3>
+            <p>Thoughtful dramas and science-fiction stories that leave an impression. Explore a few favorites on IMDb:</p>
             <div class="movie-links">
               <a href="https://www.imdb.com/title/tt2082197/" target="_blank" rel="noopener noreferrer">Barfi! &nearr;</a>
               <a href="https://www.imdb.com/title/tt0338013/" target="_blank" rel="noopener noreferrer">Eternal Sunshine &nearr;</a>
@@ -127,22 +133,22 @@
             </div>
           </article>
 
-          <article class="lore-card" data-tilt>
-            <span class="lore-pill">Athletic Arc</span>
+          <article class="about-card">
+            <span class="about-pill">Athletics</span>
             <h3>Swimming</h3>
-            <p>Endurance laps, clear head, and briefly escaping unread group-chat pings.</p>
+            <p>Builds endurance, discipline, and helps maintain focus alongside academic projects.</p>
           </article>
 
-          <article class="lore-card" data-tilt>
-            <span class="lore-pill">Mat Discipline</span>
+          <article class="about-card">
+            <span class="about-pill">Martial Arts</span>
             <h3>Judo</h3>
-            <p>Balance, focus, and politely reminding gravity who runs the room.</p>
+            <p>Practicing balance, composure, and foundational grappling techniques on the mat.</p>
           </article>
 
-          <article class="lore-card lore-accent" data-tilt>
-            <span class="lore-pill dark-pill">Curiosity Engine</span>
+          <article class="about-card about-accent">
+            <span class="about-pill dark-pill">Curiosity</span>
             <h3>Science &amp; Technology</h3>
-            <p>Exploring how things work, breaking my own code locally, and calling it &ldquo;research.&rdquo;</p>
+            <p>Exploring how modern web systems work through hands-on experimentation and practical builds.</p>
           </article>
         </div>
       </div>
@@ -154,7 +160,7 @@
         <div class="section-heading">
           <p class="eyebrow">02 &bull; Capabilities</p>
           <h2>Technical Skills</h2>
-          <p>Core technologies I use to ship clean, responsive sites.</p>
+          <p>Core technologies used to build clean, responsive websites.</p>
         </div>
 
         <div class="skills-grid">
@@ -211,31 +217,31 @@
         <div class="section-heading">
           <p class="eyebrow">03 &bull; Selected Work</p>
           <h2>Academic &amp; Lab Projects</h2>
-          <p>Hover any card to tilt &mdash; tap to launch each practical.</p>
+          <p>Select any card below to launch the corresponding practical.</p>
         </div>
 
         <div class="projects-bento">
-          <article class="project-card project-featured" data-tilt>
+          <article class="project-card project-featured">
             <img src="images/project-fest.svg" alt="TechVista 2026 college fest webpage preview">
             <div class="project-body">
               <span class="project-tag">HTML5 &bull; Unit 2</span>
               <h3>TechVista 2026 Fest Portal</h3>
-              <p>Multi-section college fest webpage with real Wikimedia open-source photography, an embedded HTML5 audio teaser, smooth nav, and event timetable.</p>
+              <p>Multi-section college fest webpage with Wikimedia open-source photography, an embedded HTML5 audio teaser, sticky navigation, and an event timetable.</p>
               <a href="../unit-2-practical/index.html" class="project-link">Launch Project &rarr;</a>
             </div>
           </article>
 
-          <article class="project-card" data-tilt>
+          <article class="project-card">
             <img src="images/project-store.jpg" alt="NovaDesk minimalist product showcase preview">
             <div class="project-body">
               <span class="project-tag">CSS3 Grid &bull; Unit 3</span>
               <h3>NovaDesk Product Showcase</h3>
-              <p>Curvy boutique storefront featuring positioned badges, smooth hover transitions, and external stylesheet theming.</p>
+              <p>Responsive product catalog featuring positioned badges, smooth hover transitions, and external stylesheet theming.</p>
               <a href="../unit-3-practical/index.html" class="project-link">Launch Project &rarr;</a>
             </div>
           </article>
 
-          <article class="project-card" data-tilt>
+          <article class="project-card">
             <img src="images/project-calculator.svg" alt="Interactive student marks calculator webpage preview">
             <div class="project-body">
               <span class="project-tag">JavaScript &bull; Unit 4</span>
@@ -248,45 +254,15 @@
       </div>
     </section>
 
-    <!-- Cat Memes Gallery -->
-    <section id="memes" class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">04 &bull; Intermission</p>
-          <h2>Internet Cat Memes</h2>
-          <p>Mandatory serotonin break before the contact form (different set from Unit 1).</p>
-        </div>
-
-        <div class="memes-grid">
-          <figure class="meme-card" data-tilt>
-            <img src="images/victory-cat.jpg" alt="Small black cat sitting triumphantly on top of a deflated giant inflatable cat with caption victory">
-            <figcaption>Finally fixing a bug after 3 hours</figcaption>
-          </figure>
-          <figure class="meme-card" data-tilt>
-            <img src="images/fridge-cat.jpg" alt="Cat looking closely at camera with caption about reopening an empty fridge 40 seconds later expecting a plot twist">
-            <figcaption>Late-night coding snack logic</figcaption>
-          </figure>
-          <figure class="meme-card" data-tilt>
-            <img src="images/thumbs-up-cat.jpg" alt="White cat giving an edited thumbs up with its paw">
-            <figcaption>Me pushing to GitHub with zero warnings</figcaption>
-          </figure>
-          <figure class="meme-card" data-tilt>
-            <img src="images/dangles-cat.jpg" alt="Fluffy gray tabby cat holding a cardboard sign saying If it dangles, it dies">
-            <figcaption>Strict hardware cable-management policy</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
     <!-- Contact Section -->
     <section id="contact" class="section">
       <div class="container">
         <div class="contact-bento">
           <div class="contact-info">
-            <p class="eyebrow">05 &bull; Say Hi</p>
-            <h2>Let&rsquo;s build something fun.</h2>
+            <p class="eyebrow">04 &bull; Contact</p>
+            <h2>Let&rsquo;s build something meaningful.</h2>
             <p>
-              Got feedback, a cool movie recommendation, or a project idea? Hit the form for a celebratory confetti pop &mdash; or email me directly.
+              Have feedback, a question, or a project idea? Send a message using the form below or email me directly.
             </p>
 
             <ul class="contact-list">
@@ -316,13 +292,13 @@
             </div>
             <div class="form-row">
               <label for="contact-email">Email Address</label>
-              <input type="email" id="contact-email" placeholder="shanghosh350@gmail.com" required>
+              <input type="email" id="contact-email" placeholder="you@example.com" required>
             </div>
             <div class="form-row">
               <label for="contact-message">Message</label>
-              <textarea id="contact-message" rows="4" placeholder="Drop a message, meme, or movie recommendation..." required></textarea>
+              <textarea id="contact-message" rows="4" placeholder="Write your message here..." required></textarea>
             </div>
-            <button type="submit" id="send-btn" class="btn btn-primary full-width">Send Message &#10022;</button>
+            <button type="submit" id="send-btn" class="btn btn-primary full-width">Send Message &rarr;</button>
             <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -332,7 +308,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> Shaan Ghosh (RU-26-01716) &bull; Built with HTML, CSS, JS, and mild panic</p>
+      <p>&copy; <span id="year">2026</span> Shaan Ghosh (RU-26-01716) &bull; Built with HTML, CSS &amp; JavaScript</p>
       <a href="#intro">Back to top &uarr;</a>
     </div>
   </footer>
